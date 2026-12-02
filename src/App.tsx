@@ -12,7 +12,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 
-type TabKey = 'overview' | 'files' | 'compatibility' | 'config';
+type TabKey = 'overview' | 'files' | 'workflow' | 'compatibility' | 'config';
 type ButtonLocation = 'TopLeft' | 'TopRight' | 'Custom' | 'Hidden';
 
 interface ProjectFileEntry {
@@ -27,6 +27,7 @@ interface ProjectFilesPayload {
   targetVersion: string;
   abi: string;
   fileCount: number;
+  rootWorkflow?: string | null;
   files: ProjectFileEntry[];
 }
 
@@ -136,6 +137,7 @@ export default function App() {
   const [selectedPath, setSelectedPath] = useState<string>('src/TradeCycling.cpp');
   const [fileQuery, setFileQuery] = useState<string>('');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const [workflowVariant, setWorkflowVariant] = useState<'root' | 'standalone'>('root');
   const [config, setConfig] = useState<ModConfigState>(DEFAULT_CONFIG);
 
   useEffect(() => {
@@ -221,9 +223,27 @@ export default function App() {
     setActiveTab('files');
   };
 
+  const standaloneWorkflowYaml = useMemo(() => {
+    return payload?.files.find((f) => f.path === '.github/workflows/build.yml')?.content ?? '';
+  }, [payload]);
+
+  const activeWorkflowYaml = workflowVariant === 'root' ? (payload?.rootWorkflow ?? '') : standaloneWorkflowYaml;
+
+  const downloadWorkflowYml = () => {
+    if (!activeWorkflowYaml) return;
+    const blob = new Blob([activeWorkflowYaml], { type: 'text/yaml' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'build.yml';
+    link.click();
+    URL.revokeObjectURL(url);
+  };
+
   const navItems: Array<{ key: TabKey; label: string }> = [
     { key: 'overview', label: 'Overview' },
     { key: 'files', label: 'Source Files' },
+    { key: 'workflow', label: 'Workflow' },
     { key: 'compatibility', label: 'Compatibility' },
     { key: 'config', label: 'Config Builder' },
   ];
@@ -926,6 +946,81 @@ export default function App() {
                   {configJsonText}
                 </pre>
               </div>
+            </div>
+          </section>
+        )}
+
+        {activeTab === 'workflow' && (
+          <section className="space-y-8">
+            <div className="rounded-xl border border-slate-200 bg-white p-8 space-y-6">
+              <div className="flex flex-wrap items-start justify-between gap-4">
+                <div className="space-y-1">
+                  <h2 className="text-lg font-semibold text-slate-900">
+                    GitHub Actions Build &amp; Release Workflow (<span className="font-mono text-sm">build.yml</span>)
+                  </h2>
+                  <p className="text-sm text-slate-600">
+                    Included at both the repository root (<span className="font-mono text-xs">.github/workflows/build.yml</span>)
+                    and inside the standalone mod folder (<span className="font-mono text-xs">TradeCycling/.github/workflows/build.yml</span>)
+                    to compile <span className="font-mono text-xs">arm64-v8a</span> and package{' '}
+                    <span className="font-mono text-xs">trade_cycling-0.1.0-arm64-v8a.levipack</span>.
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => copyText('workflow', activeWorkflowYaml)}
+                    disabled={!activeWorkflowYaml}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 whitespace-nowrap"
+                  >
+                    {copiedKey === 'workflow' ? <Check className="h-3.5 w-3.5 text-emerald-700" /> : <Copy className="h-3.5 w-3.5" />}
+                    {copiedKey === 'workflow' ? 'Copied' : 'Copy YAML'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={downloadWorkflowYml}
+                    disabled={!activeWorkflowYaml}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-800 disabled:opacity-50 whitespace-nowrap"
+                  >
+                    <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                    Download build.yml
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
+                <div className="inline-flex rounded-lg bg-slate-100 p-1">
+                  <button
+                    type="button"
+                    onClick={() => setWorkflowVariant('root')}
+                    className={`rounded-md px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${
+                      workflowVariant === 'root'
+                        ? 'bg-white text-slate-950 shadow-sm'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Repository Root (.github/workflows/build.yml)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setWorkflowVariant('standalone')}
+                    className={`rounded-md px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap ${
+                      workflowVariant === 'standalone'
+                        ? 'bg-white text-slate-950 shadow-sm'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Standalone Mod (TradeCycling/.github/workflows/build.yml)
+                  </button>
+                </div>
+                <div className="font-mono text-xs text-slate-500">
+                  Runner: ubuntu-latest · NDK 28.2.13676358 · ABI arm64-v8a
+                </div>
+              </div>
+
+              <pre className="max-h-[540px] overflow-auto rounded-lg border border-slate-200 bg-slate-50 p-5 font-mono text-xs leading-6 text-slate-800">
+                {activeWorkflowYaml || 'Loading workflow YAML...'}
+              </pre>
             </div>
           </section>
         )}

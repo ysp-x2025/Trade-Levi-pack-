@@ -50,11 +50,16 @@ async function startServer(): Promise<void> {
   app.get('/api/project-files', (_req, res) => {
     const files: ProjectFileEntry[] = [];
     walkDirectory(MOD_DIR, MOD_DIR, files);
+    const rootWorkflowPath = path.join(ROOT_DIR, '.github', 'workflows', 'build.yml');
+    const rootWorkflow = fs.existsSync(rootWorkflowPath)
+      ? fs.readFileSync(rootWorkflowPath, 'utf8')
+      : null;
     res.json({
       modId: 'trade_cycling',
       targetVersion: '1.26.66',
       abi: 'arm64-v8a',
       fileCount: files.length,
+      rootWorkflow,
       files,
     });
   });
