@@ -1,0 +1,6 @@
+{
+  "name": "Trade Cycling — LeviLauncher Android",
+  "description": "Clean-room C++20 native mod source, 1.26.66 compatibility report, config generator, and CI package builder for LeviLauncher Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

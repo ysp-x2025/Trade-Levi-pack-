@@ -1,0 +1,87 @@
+name: Build Trade Cycling (arm64-v8a)
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-arm64:
+    name: Build arm64-v8a .levipack
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Android SDK & NDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android NDK 28.2.13676358, CMake, and Ninja
+        run: |
+          sdkmanager "platforms;android-28" "ndk;28.2.13676358"
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build unzip file
+
+      - name: Build arm64-v8a .so and .levipack
+        run: |
+          chmod +x scripts/package.sh
+          ./scripts/package.sh arm64-v8a
+
+      - name: Validate ELF arm64-v8a shared library
+        run: |
+          SO_PATH="build-arm64-v8a/libtrade_cycling.so"
+          test -f "${SO_PATH}"
+          FILE_OUT="$(file "${SO_PATH}")"
+          echo "${FILE_OUT}"
+          echo "${FILE_OUT}" | grep -q "ARM aarch64"
+
+      - name: Validate .levipack archive structure
+        run: |
+          PACK_PATH="build-arm64-v8a/trade_cycling-0.1.0-arm64-v8a.levipack"
+          test -f "${PACK_PATH}"
+          python3 - << 'PY'
+          import json, zipfile, sys
+          pack = "build-arm64-v8a/trade_cycling-0.1.0-arm64-v8a.levipack"
+          required = {
+              "trade_cycling/manifest.json",
+              "trade_cycling/libtrade_cycling.so",
+              "trade_cycling/assets/mod_icon.png",
+              "trade_cycling/assets/refresh_icon.png",
+              "trade_cycling/config/config.json",
+              "trade_cycling/config/config.schema.json",
+              "trade_cycling/config/signatures_1_26_66.json",
+          }
+          with zipfile.ZipFile(pack, "r") as zf:
+              names = set(zf.namelist())
+              missing = required - names
+              if missing:
+                  print("Missing required .levipack entries:", sorted(missing), file=sys.stderr)
+                  sys.exit(1)
+              manifest = json.loads(zf.read("trade_cycling/manifest.json").decode("utf-8"))
+              assert manifest["type"] == "preload-native"
+              assert manifest["entry"] == "libtrade_cycling.so"
+              assert manifest["minecraft_versions"] == ["1.26.66"]
+              print("Validated .levipack manifest:", manifest)
+          PY
+
+      - name: Upload .levipack and .so artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: trade_cycling-0.1.0-arm64-v8a
+          path: |
+            build-arm64-v8a/trade_cycling-0.1.0-arm64-v8a.levipack
+            build-arm64-v8a/libtrade_cycling.so
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build-arm64-v8a/trade_cycling-0.1.0-arm64-v8a.levipack

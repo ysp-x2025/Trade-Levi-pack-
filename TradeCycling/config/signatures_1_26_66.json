@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "minecraft_version": "1.26.66",
+  "abi": "arm64-v8a",
+  "target_library": "libminecraftpe.so",
+  "notes": "Populate verified ARM64 byte patterns or RTTI vtable slot indices extracted directly from Minecraft Bedrock 1.26.66 arm64-v8a libminecraftpe.so, then set verified=true. Unverified entries are intentionally skipped at runtime so unsafe hooks are never installed.",
+  "symbols": {
+    "Trade2ScreenController_onOpen": {
+      "kind": "vtable",
+      "typeinfo": "22Trade2ScreenController",
+      "slot": 0,
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "Trade2ScreenController_onLeave": {
+      "kind": "vtable",
+      "typeinfo": "22Trade2ScreenController",
+      "slot": 0,
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "TradeContainerManagerModel_init": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "EconomyTradeableComponent_getOffers": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "EconomyTradeableComponent_resupplyTrades": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "EconomyTradeableComponent_notifyTrade": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "EconomyTradeableComponent_sendUpdateTradePacket": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    },
+    "Level_isClientSide": {
+      "kind": "signature",
+      "pattern": "",
+      "verified": false,
+      "status": "Requires extraction from 1.26.66 arm64-v8a libminecraftpe.so"
+    }
+  }
+}
