@@ -45,6 +45,8 @@ private:
     TradeScreenController mScreenController;
     std::vector<pl::memory::HookHandle> mHookHandles;
     bool mModMenuRegistered{false};
+    bool mKeyCallbackRegistered{false};
+    bool mActive{false};
 };
 
 } // namespace trade_cycling

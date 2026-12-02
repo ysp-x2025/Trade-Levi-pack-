@@ -110,41 +110,6 @@ void TradeScreenController::registerOverlayButton(const ModConfig& config) {
         return;
     }
 
-    const auto surface = pl::modmenu::getHudSurfaceSize();
-    float anchorX = 120.0f;
-    float anchorY = 64.0f;
-    if (surface.width > 0.0f && surface.height > 0.0f) {
-        if (config.buttonLocation == ButtonLocation::TopLeft) {
-            anchorX = surface.width * 0.34f;
-            anchorY = surface.height * 0.14f;
-        } else if (config.buttonLocation == ButtonLocation::TopRight) {
-            anchorX = surface.width * 0.64f;
-            anchorY = surface.height * 0.14f;
-        } else if (config.buttonLocation == ButtonLocation::Custom) {
-            anchorX = surface.width * 0.50f;
-            anchorY = surface.height * 0.14f;
-        }
-    }
-    anchorX += static_cast<float>(config.buttonOffsetX);
-    anchorY += static_cast<float>(config.buttonOffsetY);
-
-    pl::modmenu::HudEditorElement hudElement{
-        .elementId = std::string(kRefreshButtonId),
-        .displayName = "Cycle Trades Button",
-        .positionKeyX = "buttonOffsetX",
-        .positionKeyY = "buttonOffsetY",
-        .snapGroup = "trade_cycling",
-        .x = anchorX,
-        .y = anchorY,
-        .width = 48.0f,
-        .height = 48.0f,
-        .gridSize = 8.0f,
-        .snapThreshold = 12.0f,
-        .gridGap = 4.0f,
-        .snapFlags = pl::modmenu::HudSnapGrid | pl::modmenu::HudSnapScreenCenter,
-    };
-    pl::modmenu::submitHudEditorElements(kModuleId, std::span<const pl::modmenu::HudEditorElement>(&hudElement, 1));
-
     pl::modmenu::ButtonBuilder builder(std::string(kRefreshButtonId), "Cycle Trades");
     builder.moduleId(std::string(kModuleId))
            .modId(std::string(kModuleId))
@@ -179,7 +144,6 @@ void TradeScreenController::unregisterOverlayButton() {
         return;
     }
     pl::modmenu::unregisterButton(kRefreshButtonId);
-    pl::modmenu::submitHudEditorElements(kModuleId, {});
     mButtonRegistered = false;
 }
 

@@ -15,8 +15,8 @@ All C++ calls in this project were verified directly against `LiteLDev/preloader
 | :--- | :--- |
 | Mod Entry & Lifecycle | `<pl/Mod.hpp>` — `PL_REGISTER_MOD`, `pl::mod::NativeMod::current()`, `load()`, `enable()`, `disable()`, `unload()` |
 | Typed JSON Config | `<pl/Config.hpp>` — `pl::config::ConfigFile<ModConfig>`, `pl::config::Schema<ModConfig>`, `defaultJson()`, `schema()` |
-| Mod Menu & Overlay UI | `<pl/ModMenu.hpp>` & `<pl/ModMenuConfig.hpp>` — `ModuleBuilder`, `ButtonBuilder`, `ConfigSchemaBuilder`, `setConfigSchemaJson`, `unregisterButton`, `submitHudEditorElements`, `getHudSurfaceSize` |
-| Keybinds & Touch Input | `<pl/Input.hpp>` + `ModMenu.hpp` — `ConfigType::Keybind` + `onKeybind` (default Android `AKEYCODE_C = 31`) |
+| Mod Menu & Overlay UI | `<pl/ModMenu.hpp>` — `ModuleBuilder`, `ButtonBuilder`, `registerButton`, `unregisterButton`, `unregisterModule` |
+| Keybinds & Touch Input | `<pl/Input.hpp>` + `<pl/ModMenu.hpp>` — `pl::input::registerKeyCallback` & `ConfigType::Keybind` (default Android `AKEYCODE_C = 31`) |
 | Native Hooking & RTTI | `<pl/memory/Hook.hpp>`, `<pl/memory/Signature.hpp>`, `<pl/memory/Vtable.hpp>` — `HookHandle`, `resolveSignature`, `resolveVtableFunction` |
 
 ---

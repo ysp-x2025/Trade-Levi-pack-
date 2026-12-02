@@ -32,7 +32,6 @@ struct ModConfig {
 
 nlohmann::json makeDefaultConfigJson();
 nlohmann::json makeConfigSchemaJson();
-std::string buildModMenuSchemaJson(const ModConfig& config);
 
 } // namespace trade_cycling
 
@@ -43,42 +42,73 @@ struct pl::config::Schema<trade_cycling::ModConfig> {
         "Native Bedrock 1.26.66 trade cycling settings for LeviLauncher Android.";
 
     static constexpr FieldSchema field(std::string_view name) {
+        FieldSchema fs{};
         if (name == "version") {
-            return {.title = "Config Version", .readOnly = true};
+            fs.title = "Config Version";
+            fs.readOnly = true;
+            return fs;
         }
         if (name == "enabled") {
-            return {.title = "Enable Mod", .description = "Master toggle for Trade Cycling hooks and logic."};
+            fs.title = "Enable Mod";
+            fs.description = "Master toggle for Trade Cycling hooks and logic.";
+            return fs;
         }
         if (name == "showRefreshButton") {
-            return {.title = "Show Refresh Button", .description = "Display touch refresh button inside the Villager Trade screen."};
+            fs.title = "Show Refresh Button";
+            fs.description = "Display touch refresh button inside the Villager Trade screen.";
+            return fs;
         }
         if (name == "buttonLocation") {
-            return {.title = "Button Location", .description = "Placement preset: TopLeft, TopRight, Custom, or Hidden."};
+            fs.title = "Button Location";
+            fs.description = "Placement preset: TopLeft, TopRight, Custom, or Hidden.";
+            return fs;
         }
         if (name == "buttonOffsetX") {
-            return {.title = "Button Offset X", .description = "Horizontal offset in HUD coordinates.", .minimum = -400.0, .maximum = 400.0};
+            fs.title = "Button Offset X";
+            fs.description = "Horizontal offset in HUD coordinates.";
+            fs.minimum = -400.0;
+            fs.maximum = 400.0;
+            return fs;
         }
         if (name == "buttonOffsetY") {
-            return {.title = "Button Offset Y", .description = "Vertical offset in HUD coordinates.", .minimum = -400.0, .maximum = 400.0};
+            fs.title = "Button Offset Y";
+            fs.description = "Vertical offset in HUD coordinates.";
+            fs.minimum = -400.0;
+            fs.maximum = 400.0;
+            return fs;
         }
         if (name == "keybindKeyCode") {
-            return {.title = "Keybind KeyCode", .description = "Android KeyEvent keycode (31 = C).", .minimum = 0.0, .maximum = 300.0};
+            fs.title = "Keybind KeyCode";
+            fs.description = "Android KeyEvent keycode (31 = C).";
+            fs.minimum = 0.0;
+            fs.maximum = 300.0;
+            return fs;
         }
         if (name == "protectTradedVillagers") {
-            return {.title = "Protect Traded Villagers", .description = "Prevent cycling trades once villager XP > 0."};
+            fs.title = "Protect Traded Villagers";
+            fs.description = "Prevent cycling trades once villager XP > 0.";
+            return fs;
         }
         if (name == "requireWorkstation") {
-            return {.title = "Require Workstation", .description = "Require villager to remain linked to a job site block."};
+            fs.title = "Require Workstation";
+            fs.description = "Require villager to remain linked to a job site block.";
+            return fs;
         }
         if (name == "bypassWorkHours") {
-            return {.title = "Bypass Work Hours", .description = "Allow trade cycling outside villager scheduled work hours."};
+            fs.title = "Bypass Work Hours";
+            fs.description = "Allow trade cycling outside villager scheduled work hours.";
+            return fs;
         }
         if (name == "preventExploitWhenSlotsFilled") {
-            return {.title = "Anti-Dupe Input Guard", .description = "Block cycling while items remain in trade input slots."};
+            fs.title = "Anti-Dupe Input Guard";
+            fs.description = "Block cycling while items remain in trade input slots.";
+            return fs;
         }
         if (name == "debugLogging") {
-            return {.title = "Debug Logging", .description = "Emit detailed diagnostics to Android logcat."};
+            fs.title = "Debug Logging";
+            fs.description = "Emit detailed diagnostics to Android logcat.";
+            return fs;
         }
-        return {};
+        return fs;
     }
 };

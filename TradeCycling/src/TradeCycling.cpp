@@ -2,8 +2,8 @@
 
 #include <filesystem>
 #include <magic_enum/magic_enum.hpp>
+#include <pl/Input.hpp>
 #include <pl/ModMenu.hpp>
-#include <pl/ModMenuConfig.hpp>
 
 namespace trade_cycling {
 
@@ -89,8 +89,21 @@ bool TradeCyclingMod::enable() {
 
     gActiveScreenController = &mScreenController;
     gActiveConfig = &mConfig;
+    mActive = true;
 
     registerModMenu();
+
+    if (!mKeyCallbackRegistered) {
+        mKeyCallbackRegistered = true;
+        pl::input::registerKeyCallback([this](const pl::input::KeyEvent& event) {
+            if (!mActive || !mConfig.enabled || !mScreenController.isTradeScreenOpen()) {
+                return false;
+            }
+            const auto result = mScreenController.triggerRefreshFromKeybind(
+                event.keyCode, event.isKeyDown, mConfig, mRefreshEngine);
+            return result.cycled;
+        });
+    }
 
     if (!mConfig.enabled) {
         logger.info("Trade Cycling is disabled in configuration; hooks skipped.");
@@ -112,6 +125,7 @@ bool TradeCyclingMod::enable() {
 }
 
 bool TradeCyclingMod::disable() {
+    mActive = false;
     removeGameHooks();
     mScreenController.shutdown();
     unregisterModMenu();
@@ -121,6 +135,7 @@ bool TradeCyclingMod::disable() {
 }
 
 bool TradeCyclingMod::unload() {
+    mActive = false;
     removeGameHooks();
     mScreenController.shutdown();
     unregisterModMenu();
@@ -176,24 +191,15 @@ void TradeCyclingMod::registerModMenu() {
            })
            .onConfigChanged([this](std::string_view, std::string_view key, std::string_view value) {
                handleConfigChange(key, value);
-           })
-           .onKeybind([this](std::string_view, std::string_view key, bool isDown) {
-               if (key == "keybindKeyCode") {
-                   mScreenController.triggerRefreshFromKeybind(mConfig.keybindKeyCode, isDown, mConfig, mRefreshEngine);
-               }
            });
 
     mModMenuRegistered = builder.registerModule();
-    if (mModMenuRegistered) {
-        pl::modmenu::setConfigSchemaJson(kModuleId, buildModMenuSchemaJson(mConfig));
-    }
 }
 
 void TradeCyclingMod::unregisterModMenu() {
     if (!mModMenuRegistered) {
         return;
     }
-    pl::modmenu::clearConfigSchema(kModuleId);
     pl::modmenu::unregisterModule(kModuleId);
     mModMenuRegistered = false;
 }
