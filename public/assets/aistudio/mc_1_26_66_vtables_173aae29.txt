@@ -1,0 +1,2104 @@
+Binary: /data/data/com.termux/files/home/mc_probe/lib/arm64-v8a/libminecraftpe.so
+.text        va=0x6834d60 size=0xcd9f1a0
+.rodata      va=0x2419f80 size=0x136c134
+.data.rel.ro va=0x1368b520 size=0x90a3d8
+RELA R_AARCH64_RELATIVE count=868396 | .relr.dyn=False
+
+========================================================================
+RTTI TARGET: 22Trade2ScreenController
+  _ZTS @ 0x2d8c12d
+  _ZTI matches: ['0x139852c8']
+  VTable @ 0x13983030 (offset_to_top=0)
+    [  0] 0xa653554  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 88 99 04 90
+    [  1] 0xa653628  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  2] 0x9e96ce4  C0 03 5F D6 FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9
+    [  3] 0xa653674  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [  4] 0x9e95d9c  FD 7B BC A9 F7 0B 00 F9 F6 57 02 A9 F4 4F 03 A9
+    [  5] 0x9e96c60  1F 01 00 39 1F 61 00 39 C0 03 5F D6 C0 03 5F D6
+    [  6] 0x9e96c6c  C0 03 5F D6 FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9
+    [  7] 0x9dd110c  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  8] 0x9e95744  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 13 A8 43 F9
+    [  9] 0x9e95784  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 13 A8 43 F9
+    [ 10] 0xa88d8b8  FF 03 01 D1 FD 7B 02 A9 F4 4F 03 A9 FD 83 00 91
+    [ 11] 0xa88d950  FF 03 01 D1 FD 7B 02 A9 F3 1B 00 F9 FD 83 00 91
+    [ 12] 0x9e957cc  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 08 A8 43 F9
+    [ 13] 0xa88d65c  FF 03 03 D1 FD 7B 09 A9 F5 53 00 F9 F4 4F 0B A9
+    [ 14] 0x9e95830  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 15] 0x8958024  C0 03 5F D6 C0 03 5F D6 1F 7D 00 A9 1F 09 00 F9
+    [ 16] 0xa653840  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 17] 0xa88d88c  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 18] 0x9dd1144  3F 04 00 71 61 00 00 54 28 00 80 52 08 D0 23 39
+    [ 19] 0xa899780  8C F5 D7 17 FF 83 03 D1 FD 7B 0A A9 F8 5F 0B A9
+    [ 20] 0xa899784  FF 83 03 D1 FD 7B 0A A9 F8 5F 0B A9 F6 57 0C A9
+    [ 21] 0x8958028  C0 03 5F D6 1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6
+    [ 22] 0x9dd1168  29 08 40 B9 2A 00 40 F9 28 00 80 52 08 10 0A B9
+    [ 23] 0x9dd1184  48 00 80 52 01 04 05 F9 08 10 0A B9 C0 03 5F D6
+    [ 24] 0xa88d87c  00 6C 44 F9 42 90 F5 17 00 6C 44 F9 58 90 F5 17
+    [ 25] 0xa88d884  00 6C 44 F9 58 90 F5 17 FD 7B BE A9 F3 0B 00 F9
+    [ 26] 0x9e977e8  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 27] 0xa653724  FF 43 01 D1 FD 7B 02 A9 F5 1B 00 F9 F4 4F 04 A9
+    [ 28] 0x895802c  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 1F 7D 00 A9
+    [ 29] 0x8958038  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 C0 03 5F D6
+    [ 30] 0x8958044  C0 03 5F D6 20 00 80 52 C0 03 5F D6 C0 03 5F D6
+    [ 31] 0x9e98740  20 00 80 52 C0 03 5F D6 C0 03 5F D6 E0 03 1F 2A
+    [ 32] 0x8958048  20 00 80 52 C0 03 5F D6 C0 03 5F D6 FD 7B BE A9
+    [ 33] 0xa88d874  00 6C 44 F9 C3 43 F5 17 00 6C 44 F9 42 90 F5 17
+    [ 34] 0x9ea4600  00 68 40 F9 C0 03 5F D6 C0 03 5F D6 C0 03 5F D6
+    [ 35] 0x9ea4608  C0 03 5F D6 C0 03 5F D6 C0 03 5F D6 08 D1 04 F0
+    [ 36] 0x9ea4610  C0 03 5F D6 08 D1 04 F0 08 61 3A 91 01 08 00 B9
+    [ 37] 0x9ea460c  C0 03 5F D6 C0 03 5F D6 08 D1 04 F0 08 61 3A 91
+    [ 38] 0xa89d058  08 E8 48 B9 1F 0D 00 71 E0 07 9F 1A C0 03 5F D6
+    [ 39] 0x9dd6ea4  20 00 80 52 C0 03 5F D6 FF 83 01 D1 FD 7B 03 A9
+    [ 40] 0xa655b34  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F3 03 00 AA
+    [ 41] 0xa895314  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 08 EC 48 B9
+    [ 42] 0xa895388  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 08 00 40 F9
+    [ 43] 0xa8953d0  08 EC 48 B9 1F 05 00 71 61 01 00 54 FD 7B BF A9
+    [ 44] 0xa653c90  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 45] 0xa89541c  E0 03 08 AA 21 F4 FB B0 21 88 23 91 42 03 80 52
+    [ 46] 0xa656538  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 C2 D1 04 90
+    [ 47] 0xa895444  E0 03 08 AA 61 E0 FB 90 21 0C 3F 91 22 03 80 52
+    [ 48] 0x9dd3c98  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [ 49] 0x9dd3e5c  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 09 00 40 F9
+    [ 50] 0xa895464  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 E0 03 08 AA
+    [ 51] 0xa89d768  00 6C 44 F9 4F C6 F5 17 FF 43 02 D1 FD 7B 06 A9
+    [ 52] 0xa8965c4  FF 83 06 D1 FD 7B 15 A9 FC B3 00 F9 F8 5F 17 A9
+    [ 53] 0x9dd75f8  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 54] 0x9dd1ab4  FF 03 02 D1 FD 7B 04 A9 F8 5F 05 A9 F6 57 06 A9
+    [ 55] 0x9dd1bc0  FF 03 04 D1 FD 7B 0C A9 F7 6B 00 F9 F6 57 0E A9
+    [ 56] 0x9dd1d38  FF 03 02 D1 FD 7B 04 A9 F8 5F 05 A9 F6 57 06 A9
+    [ 57] 0x9dd1e44  FF 43 03 D1 FD 7B 09 A9 F8 5F 0A A9 F6 57 0B A9
+    [ 58] 0x9dd32e8  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [ 59] 0x9dd3680  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 60] 0x9dd38fc  FF 43 02 D1 FD 7B 05 A9 F7 33 00 F9 F6 57 07 A9
+    [ 61] 0x9dd3ecc  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 62] 0x9dd4020  FF C3 01 D1 FD 7B 03 A9 F7 23 00 F9 F6 57 05 A9
+    [ 63] 0x9dd410c  FD 7B BF A9 FD 03 00 91 08 00 40 F9 08 E9 40 F9
+    [ 64] 0xa653870  FF C3 02 D1 FD 7B 08 A9 F6 57 09 A9 F4 4F 0A A9
+    [ 65] 0x9dd42e8  FF 83 01 D1 FD 7B 02 A9 F7 1B 00 F9 F6 57 04 A9
+    [ 66] 0x9dd42e0  E0 03 1F 2A C0 03 5F D6 FF 83 01 D1 FD 7B 02 A9
+    [ 67] 0x9dd4bdc  29 00 40 39 2A 04 40 F9 E8 03 1F 2A 2B FD 41 D3
+    [ 68] 0x9dd4ca8  FD 7B BF A9 FD 03 00 91 BE F0 FF 97 C1 20 05 F0
+    [ 69] 0x9dd4cc4  FF 03 01 D1 FD 7B 02 A9 F4 4F 03 A9 FD 83 00 91
+    [ 70] 0x9dd4e04  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F4 03 00 AA
+    [ 71] 0xa655ee0  FF 83 03 D1 FD 7B 08 A9 FC 6F 09 A9 FA 67 0A A9
+    [ 72] 0xa655b88  FF 83 01 D1 FD 7B 03 A9 F6 57 04 A9 F4 4F 05 A9
+    [ 73] 0xa653cf8  FF C3 03 D1 FD 7B 0B A9 F7 63 00 F9 F6 57 0D A9
+    [ 74] 0xa65503c  FF C3 03 D1 FD 7B 0C A9 F6 57 0D A9 F4 4F 0E A9
+    [ 75] 0x9dd709c  FF 43 02 D1 FD 7B 07 A9 F4 4F 08 A9 FD C3 01 91
+    [ 76] 0x9dd7268  FF 43 01 D1 FD 7B 02 A9 F6 57 03 A9 F4 4F 04 A9
+    [ 77] 0x9dd7684  E0 03 1F 2A C0 03 5F D6 FF 83 01 D1 FD 7B 02 A9
+    [end at slot 78: 0xfffffffffffff750]
+    --- slot 0 (0xa653554) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a653554: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a653558: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ a65355c: 910003fd     	mov	x29, sp
+ a653560: 90049988     	adrp	x8, 0x13983000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x6c88>
+ a653564: 9100c108     	add	x8, x8, #0x30
+ a653568: aa0003f3     	mov	x19, x0
+ a65356c: 910a0109     	add	x9, x8, #0x280
+ a653570: f9000008     	str	x8, [x0]
+ a653574: 52823008     	mov	w8, #0x1180             // =4480
+ a653578: f9045809     	str	x9, [x0, #0x8b0]
+ a65357c: 8b080000     	add	x0, x0, x8
+ a653580: 9584b10d     	bl	0x1077f9b4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dc178>
+ a653584: 52822008     	mov	w8, #0x1100             // =4352
+ a653588: 8b080260     	add	x0, x19, x8
+ a65358c: 9584b10a     	bl	0x1077f9b4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dc178>
+ a653590: 52821008     	mov	w8, #0x1080             // =4224
+ a653594: 8b080260     	add	x0, x19, x8
+ a653598: 9584b107     	bl	0x1077f9b4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x47dc178>
+ a65359c: 52820f08     	mov	w8, #0x1078             // =4216
+    --- slot 1 (0xa653628) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a653628: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a65362c: f9000bf3     	str	x19, [sp, #0x10]
+ a653630: 910003fd     	mov	x29, sp
+ a653634: aa0003f3     	mov	x19, x0
+ a653638: 97ffffc7     	bl	0xa653554 <_ZdlPvSt11align_val_t+0x9beb9c>
+ a65363c: aa1303e0     	mov	x0, x19
+ a653640: f9400bf3     	ldr	x19, [sp, #0x10]
+ a653644: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a653648: 1506c284     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a65364c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a653650: f9000bf3     	str	x19, [sp, #0x10]
+ a653654: 910003fd     	mov	x29, sp
+ a653658: d122c013     	sub	x19, x0, #0x8b0
+ a65365c: aa1303e0     	mov	x0, x19
+ a653660: 97ffffbd     	bl	0xa653554 <_ZdlPvSt11align_val_t+0x9beb9c>
+ a653664: aa1303e0     	mov	x0, x19
+ a653668: f9400bf3     	ldr	x19, [sp, #0x10]
+ a65366c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a653670: 1506c27a     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+    --- slot 2 (0x9e96ce4) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96ce4: d65f03c0     	ret
+ 9e96ce8: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96cec: f9000bf5     	str	x21, [sp, #0x10]
+ 9e96cf0: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96cf4: 910003fd     	mov	x29, sp
+ 9e96cf8: f943a814     	ldr	x20, [x0, #0x750]
+ 9e96cfc: f943ac15     	ldr	x21, [x0, #0x758]
+ 9e96d00: eb15029f     	cmp	x20, x21
+ 9e96d04: 540001c0     	b.eq	0x9e96d3c <_ZdlPvSt11align_val_t+0x202384>
+ 9e96d08: 2a1f03f3     	mov	w19, wzr
+ 9e96d0c: f8410680     	ldr	x0, [x20], #0x10
+ 9e96d10: f9400008     	ldr	x8, [x0]
+ 9e96d14: f9400d08     	ldr	x8, [x8, #0x18]
+ 9e96d18: d63f0100     	blr	x8
+ 9e96d1c: eb15029f     	cmp	x20, x21
+ 9e96d20: 2a130013     	orr	w19, w0, w19
+ 9e96d24: 54ffff41     	b.ne	0x9e96d0c <_ZdlPvSt11align_val_t+0x202354>
+ 9e96d28: 2a1303e0     	mov	w0, w19
+ 9e96d2c: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+    --- slot 3 (0xa653674) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a653674: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ a653678: a90157f6     	stp	x22, x21, [sp, #0x10]
+ a65367c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ a653680: 910003fd     	mov	x29, sp
+ a653684: aa0003f3     	mov	x19, x0
+ a653688: 97ddf35e     	bl	0x9dd0400 <_ZdlPvSt11align_val_t+0x13ba48>
+ a65368c: f9474a68     	ldr	x8, [x19, #0xe90]
+ a653690: 2a0003f4     	mov	w20, w0
+ a653694: aa0803e0     	mov	x0, x8
+ a653698: 956c0382     	bl	0x101544a0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41b0c64>
+ a65369c: b94ec276     	ldr	w22, [x19, #0xec0]
+ a6536a0: 6b16001f     	cmp	w0, w22
+ a6536a4: 54000121     	b.ne	0xa6536c8 <_ZdlPvSt11align_val_t+0x9bed10>
+ a6536a8: b94ec668     	ldr	w8, [x19, #0xec4]
+ a6536ac: 71004d1f     	cmp	w8, #0x13
+ a6536b0: 540002cd     	b.le	0xa653708 <_ZdlPvSt11align_val_t+0x9bed50>
+ a6536b4: 2a1403e0     	mov	w0, w20
+ a6536b8: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+ a6536bc: a94157f6     	ldp	x22, x21, [sp, #0x10]
+    --- slot 4 (0x9e95d9c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95d9c: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+ 9e95da0: f9000bf7     	str	x23, [sp, #0x10]
+ 9e95da4: a90257f6     	stp	x22, x21, [sp, #0x20]
+ 9e95da8: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ 9e95dac: 910003fd     	mov	x29, sp
+ 9e95db0: f943a808     	ldr	x8, [x0, #0x750]
+ 9e95db4: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e95db8: aa0003f3     	mov	x19, x0
+ 9e95dbc: aa0103f5     	mov	x21, x1
+ 9e95dc0: 2a1f03f4     	mov	w20, wzr
+ 9e95dc4: eb16011f     	cmp	x8, x22
+ 9e95dc8: 540002a0     	b.eq	0x9e95e1c <_ZdlPvSt11align_val_t+0x201464>
+ 9e95dcc: 91004117     	add	x23, x8, #0x10
+ 9e95dd0: f85f02e0     	ldur	x0, [x23, #-0x10]
+ 9e95dd4: aa1503e1     	mov	x1, x21
+ 9e95dd8: f9400008     	ldr	x8, [x0]
+ 9e95ddc: f9401108     	ldr	x8, [x8, #0x20]
+ 9e95de0: d63f0100     	blr	x8
+ 9e95de4: 2a140014     	orr	w20, w0, w20
+    --- slot 5 (0x9e96c60) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96c60: 3900011f     	strb	wzr, [x8]
+ 9e96c64: 3900611f     	strb	wzr, [x8, #0x18]
+ 9e96c68: d65f03c0     	ret
+ 9e96c6c: d65f03c0     	ret
+ 9e96c70: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96c74: a90157f6     	stp	x22, x21, [sp, #0x10]
+ 9e96c78: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96c7c: 910003fd     	mov	x29, sp
+ 9e96c80: f943a815     	ldr	x21, [x0, #0x750]
+ 9e96c84: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e96c88: eb1602bf     	cmp	x21, x22
+ 9e96c8c: 54000200     	b.eq	0x9e96ccc <_ZdlPvSt11align_val_t+0x202314>
+ 9e96c90: 2a0103f3     	mov	w19, w1
+ 9e96c94: 2a1f03f4     	mov	w20, wzr
+ 9e96c98: f84106a0     	ldr	x0, [x21], #0x10
+ 9e96c9c: 2a1303e1     	mov	w1, w19
+ 9e96ca0: f9400008     	ldr	x8, [x0]
+ 9e96ca4: f9404908     	ldr	x8, [x8, #0x90]
+ 9e96ca8: d63f0100     	blr	x8
+    --- slot 6 (0x9e96c6c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96c6c: d65f03c0     	ret
+ 9e96c70: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96c74: a90157f6     	stp	x22, x21, [sp, #0x10]
+ 9e96c78: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96c7c: 910003fd     	mov	x29, sp
+ 9e96c80: f943a815     	ldr	x21, [x0, #0x750]
+ 9e96c84: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e96c88: eb1602bf     	cmp	x21, x22
+ 9e96c8c: 54000200     	b.eq	0x9e96ccc <_ZdlPvSt11align_val_t+0x202314>
+ 9e96c90: 2a0103f3     	mov	w19, w1
+ 9e96c94: 2a1f03f4     	mov	w20, wzr
+ 9e96c98: f84106a0     	ldr	x0, [x21], #0x10
+ 9e96c9c: 2a1303e1     	mov	w1, w19
+ 9e96ca0: f9400008     	ldr	x8, [x0]
+ 9e96ca4: f9404908     	ldr	x8, [x8, #0x90]
+ 9e96ca8: d63f0100     	blr	x8
+ 9e96cac: eb1602bf     	cmp	x21, x22
+ 9e96cb0: 2a140014     	orr	w20, w0, w20
+ 9e96cb4: 54ffff21     	b.ne	0x9e96c98 <_ZdlPvSt11align_val_t+0x2022e0>
+    --- slot 7 (0x9dd110c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd110c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9dd1110: f9000bf3     	str	x19, [sp, #0x10]
+ 9dd1114: 910003fd     	mov	x29, sp
+ 9dd1118: aa0003f3     	mov	x19, x0
+ 9dd111c: 942ac9d5     	bl	0xa883870 <_ZdlPvSt11align_val_t+0xbeeeb8>
+ 9dd1120: f944f260     	ldr	x0, [x19, #0x9e0]
+ 9dd1124: 2a1f03e1     	mov	w1, wzr
+ 9dd1128: 941f1a10     	bl	0xa597968 <_ZdlPvSt11align_val_t+0x902fb0>
+ 9dd112c: f9400268     	ldr	x8, [x19]
+ 9dd1130: f940d501     	ldr	x1, [x8, #0x1a8]
+ 9dd1134: aa1303e0     	mov	x0, x19
+ 9dd1138: f9400bf3     	ldr	x19, [sp, #0x10]
+ 9dd113c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9dd1140: d61f0020     	br	x1
+ 9dd1144: 7100043f     	cmp	w1, #0x1
+ 9dd1148: 54000061     	b.ne	0x9dd1154 <_ZdlPvSt11align_val_t+0x13c79c>
+ 9dd114c: 52800028     	mov	w8, #0x1                // =1
+ 9dd1150: 3923d008     	strb	w8, [x0, #0x8f4]
+ 9dd1154: 140316c7     	b	0x9e96c70 <_ZdlPvSt11align_val_t+0x2022b8>
+    --- slot 8 (0x9e95744) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95744: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95748: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9574c: 910003fd     	mov	x29, sp
+ 9e95750: f943a813     	ldr	x19, [x0, #0x750]
+ 9e95754: f943ac14     	ldr	x20, [x0, #0x758]
+ 9e95758: eb14027f     	cmp	x19, x20
+ 9e9575c: 540000e0     	b.eq	0x9e95778 <_ZdlPvSt11align_val_t+0x200dc0>
+ 9e95760: f8410660     	ldr	x0, [x19], #0x10
+ 9e95764: f9400008     	ldr	x8, [x0]
+ 9e95768: f9402108     	ldr	x8, [x8, #0x40]
+ 9e9576c: d63f0100     	blr	x8
+ 9e95770: eb14027f     	cmp	x19, x20
+ 9e95774: 54ffff61     	b.ne	0x9e95760 <_ZdlPvSt11align_val_t+0x200da8>
+ 9e95778: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ 9e9577c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9e95780: d65f03c0     	ret
+ 9e95784: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95788: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9578c: 910003fd     	mov	x29, sp
+    --- slot 9 (0x9e95784) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95784: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95788: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9578c: 910003fd     	mov	x29, sp
+ 9e95790: f943a813     	ldr	x19, [x0, #0x750]
+ 9e95794: f943ac14     	ldr	x20, [x0, #0x758]
+ 9e95798: eb14027f     	cmp	x19, x20
+ 9e9579c: 540000e0     	b.eq	0x9e957b8 <_ZdlPvSt11align_val_t+0x200e00>
+ 9e957a0: f8410660     	ldr	x0, [x19], #0x10
+ 9e957a4: f9400008     	ldr	x8, [x0]
+ 9e957a8: f9402508     	ldr	x8, [x8, #0x48]
+ 9e957ac: d63f0100     	blr	x8
+ 9e957b0: eb14027f     	cmp	x19, x20
+ 9e957b4: 54ffff61     	b.ne	0x9e957a0 <_ZdlPvSt11align_val_t+0x200de8>
+ 9e957b8: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ 9e957bc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9e957c0: d65f03c0     	ret
+ 9e957c4: 52800200     	mov	w0, #0x10               // =16
+ 9e957c8: d65f03c0     	ret
+ 9e957cc: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+    --- slot 10 (0xa88d8b8) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d8b8: d10103ff     	sub	sp, sp, #0x40
+ a88d8bc: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ a88d8c0: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ a88d8c4: 910083fd     	add	x29, sp, #0x20
+ a88d8c8: d53bd054     	mrs	x20, TPIDR_EL0
+ a88d8cc: aa0003f3     	mov	x19, x0
+ a88d8d0: f9401688     	ldr	x8, [x20, #0x28]
+ a88d8d4: f81f83a8     	stur	x8, [x29, #-0x8]
+ a88d8d8: d2800368     	mov	x8, #0x1b               // =27
+ a88d8dc: f2a00388     	movk	x8, #0x1c, lsl #16
+ a88d8e0: f9446c00     	ldr	x0, [x0, #0x8d8]
+ a88d8e4: f2c003a8     	movk	x8, #0x1d, lsl #32
+ a88d8e8: f2e003c8     	movk	x8, #0x1e, lsl #48
+ a88d8ec: f9000be8     	str	x8, [sp, #0x10]
+ a88d8f0: f9400008     	ldr	x8, [x0]
+ a88d8f4: f9400908     	ldr	x8, [x8, #0x10]
+ a88d8f8: d63f0100     	blr	x8
+ a88d8fc: 910043e2     	add	x2, sp, #0x10
+ a88d900: 52800081     	mov	w1, #0x4                // =4
+    --- slot 11 (0xa88d950) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d950: d10103ff     	sub	sp, sp, #0x40
+ a88d954: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ a88d958: f9001bf3     	str	x19, [sp, #0x30]
+ a88d95c: 910083fd     	add	x29, sp, #0x20
+ a88d960: d53bd053     	mrs	x19, TPIDR_EL0
+ a88d964: f9401668     	ldr	x8, [x19, #0x28]
+ a88d968: f81f83a8     	stur	x8, [x29, #-0x8]
+ a88d96c: d2800368     	mov	x8, #0x1b               // =27
+ a88d970: f2a00388     	movk	x8, #0x1c, lsl #16
+ a88d974: f9446c00     	ldr	x0, [x0, #0x8d8]
+ a88d978: f2c003a8     	movk	x8, #0x1d, lsl #32
+ a88d97c: f2e003c8     	movk	x8, #0x1e, lsl #48
+ a88d980: f9000be8     	str	x8, [sp, #0x10]
+ a88d984: f9400008     	ldr	x8, [x0]
+ a88d988: f9400908     	ldr	x8, [x8, #0x10]
+ a88d98c: d63f0100     	blr	x8
+ a88d990: 910043e2     	add	x2, sp, #0x10
+ a88d994: 52800081     	mov	w1, #0x4                // =4
+ a88d998: 92401c00     	and	x0, x0, #0xff
+    --- slot 12 (0x9e957cc) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e957cc: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e957d0: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e957d4: 910003fd     	mov	x29, sp
+ 9e957d8: f943a808     	ldr	x8, [x0, #0x750]
+ 9e957dc: f943ac13     	ldr	x19, [x0, #0x758]
+ 9e957e0: eb13011f     	cmp	x8, x19
+ 9e957e4: 540001c0     	b.eq	0x9e9581c <_ZdlPvSt11align_val_t+0x200e64>
+ 9e957e8: 91004114     	add	x20, x8, #0x10
+ 9e957ec: f85f0280     	ldur	x0, [x20, #-0x10]
+ 9e957f0: f9400008     	ldr	x8, [x0]
+ 9e957f4: f9403108     	ldr	x8, [x8, #0x60]
+ 9e957f8: d63f0100     	blr	x8
+ 9e957fc: 36000080     	tbz	w0, #0x0, 0x9e9580c <_ZdlPvSt11align_val_t+0x200e54>
+ 9e95800: eb13029f     	cmp	x20, x19
+ 9e95804: 91004294     	add	x20, x20, #0x10
+ 9e95808: 54ffff21     	b.ne	0x9e957ec <_ZdlPvSt11align_val_t+0x200e34>
+ 9e9580c: 12000000     	and	w0, w0, #0x1
+ 9e95810: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ 9e95814: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+    --- slot 13 (0xa88d65c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d65c: d10303ff     	sub	sp, sp, #0xc0
+ a88d660: a9097bfd     	stp	x29, x30, [sp, #0x90]
+ a88d664: f90053f5     	str	x21, [sp, #0xa0]
+ a88d668: a90b4ff4     	stp	x20, x19, [sp, #0xb0]
+ a88d66c: 910243fd     	add	x29, sp, #0x90
+ a88d670: d53bd054     	mrs	x20, TPIDR_EL0
+ a88d674: aa0003f3     	mov	x19, x0
+ a88d678: f9401688     	ldr	x8, [x20, #0x28]
+ a88d67c: f81f83a8     	stur	x8, [x29, #-0x8]
+ a88d680: f9400008     	ldr	x8, [x0]
+ a88d684: f9403108     	ldr	x8, [x8, #0x60]
+ a88d688: d63f0100     	blr	x8
+ a88d68c: 36000260     	tbz	w0, #0x0, 0xa88d6d8 <_ZdlPvSt11align_val_t+0xbf8d20>
+ a88d690: b948ea68     	ldr	w8, [x19, #0x8e8]
+ a88d694: 7100091f     	cmp	w8, #0x2
+ a88d698: 54000660     	b.eq	0xa88d764 <_ZdlPvSt11align_val_t+0xbf8dac>
+ a88d69c: 7100051f     	cmp	w8, #0x1
+ a88d6a0: 54000280     	b.eq	0xa88d6f0 <_ZdlPvSt11align_val_t+0xbf8d38>
+ a88d6a4: 350001a8     	cbnz	w8, 0xa88d6d8 <_ZdlPvSt11align_val_t+0xbf8d20>
+    --- slot 14 (0x9e95830) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95830: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e95834: f9000bf5     	str	x21, [sp, #0x10]
+ 9e95838: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e9583c: 910003fd     	mov	x29, sp
+ 9e95840: f943a814     	ldr	x20, [x0, #0x750]
+ 9e95844: f943ac15     	ldr	x21, [x0, #0x758]
+ 9e95848: aa0003f3     	mov	x19, x0
+ 9e9584c: eb15029f     	cmp	x20, x21
+ 9e95850: 540000e0     	b.eq	0x9e9586c <_ZdlPvSt11align_val_t+0x200eb4>
+ 9e95854: f8410680     	ldr	x0, [x20], #0x10
+ 9e95858: f9400008     	ldr	x8, [x0]
+ 9e9585c: f9403908     	ldr	x8, [x8, #0x70]
+ 9e95860: d63f0100     	blr	x8
+ 9e95864: eb15029f     	cmp	x20, x21
+ 9e95868: 54ffff61     	b.ne	0x9e95854 <_ZdlPvSt11align_val_t+0x200e9c>
+ 9e9586c: 52800028     	mov	w8, #0x1                // =1
+ 9e95870: 39036268     	strb	w8, [x19, #0xd8]
+ 9e95874: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+ 9e95878: f9400bf5     	ldr	x21, [sp, #0x10]
+    --- slot 15 (0x8958024) ---
+00000000088b5db8 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus>:
+ 8958024: d65f03c0     	ret
+ 8958028: d65f03c0     	ret
+ 895802c: a9007d1f     	stp	xzr, xzr, [x8]
+ 8958030: f900091f     	str	xzr, [x8, #0x10]
+ 8958034: d65f03c0     	ret
+ 8958038: a9007d1f     	stp	xzr, xzr, [x8]
+ 895803c: f900091f     	str	xzr, [x8, #0x10]
+ 8958040: d65f03c0     	ret
+ 8958044: d65f03c0     	ret
+ 8958048: 52800020     	mov	w0, #0x1                // =1
+ 895804c: d65f03c0     	ret
+ 8958050: d65f03c0     	ret
+ 8958054: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 8958058: f9000bf3     	str	x19, [sp, #0x10]
+ 895805c: 910003fd     	mov	x29, sp
+ 8958060: aa0003f3     	mov	x19, x0
+ 8958064: b00570c8     	adrp	x8, 0x13771000 <_ZTINSt6__ndk110__function6__baseIFvNS_8functionIFvvEEEEEE+0x71d8>
+ 8958068: 912ec108     	add	x8, x8, #0xbb0
+ 895806c: f9000008     	str	x8, [x0]
+    --- slot 16 (0xa653840) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a653840: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a653844: f9000bf3     	str	x19, [sp, #0x10]
+ a653848: 910003fd     	mov	x29, sp
+ a65384c: aa0003f3     	mov	x19, x0
+ a653850: f9474800     	ldr	x0, [x0, #0xe90]
+ a653854: f9400008     	ldr	x8, [x0]
+ a653858: f9407108     	ldr	x8, [x8, #0xe0]
+ a65385c: d63f0100     	blr	x8
+ a653860: aa1303e0     	mov	x0, x19
+ a653864: f9400bf3     	ldr	x19, [sp, #0x10]
+ a653868: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a65386c: 17ddf63b     	b	0x9dd1158 <_ZdlPvSt11align_val_t+0x13c7a0>
+ a653870: d102c3ff     	sub	sp, sp, #0xb0
+ a653874: a9087bfd     	stp	x29, x30, [sp, #0x80]
+ a653878: a90957f6     	stp	x22, x21, [sp, #0x90]
+ a65387c: a90a4ff4     	stp	x20, x19, [sp, #0xa0]
+ a653880: 910203fd     	add	x29, sp, #0x80
+ a653884: d53bd056     	mrs	x22, TPIDR_EL0
+ a653888: f94016c8     	ldr	x8, [x22, #0x28]
+    --- slot 17 (0xa88d88c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d88c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a88d890: f9000bf3     	str	x19, [sp, #0x10]
+ a88d894: 910003fd     	mov	x29, sp
+ a88d898: aa0003f3     	mov	x19, x0
+ a88d89c: 9125a000     	add	x0, x0, #0x968
+ a88d8a0: 94fe1332     	bl	0xe812568 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286ed2c>
+ a88d8a4: 52800028     	mov	w8, #0x1                // =1
+ a88d8a8: 39258268     	strb	w8, [x19, #0x960]
+ a88d8ac: f9400bf3     	ldr	x19, [sp, #0x10]
+ a88d8b0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a88d8b4: d65f03c0     	ret
+ a88d8b8: d10103ff     	sub	sp, sp, #0x40
+ a88d8bc: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ a88d8c0: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ a88d8c4: 910083fd     	add	x29, sp, #0x20
+ a88d8c8: d53bd054     	mrs	x20, TPIDR_EL0
+ a88d8cc: aa0003f3     	mov	x19, x0
+ a88d8d0: f9401688     	ldr	x8, [x20, #0x28]
+ a88d8d4: f81f83a8     	stur	x8, [x29, #-0x8]
+    --- slot 18 (0x9dd1144) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd1144: 7100043f     	cmp	w1, #0x1
+ 9dd1148: 54000061     	b.ne	0x9dd1154 <_ZdlPvSt11align_val_t+0x13c79c>
+ 9dd114c: 52800028     	mov	w8, #0x1                // =1
+ 9dd1150: 3923d008     	strb	w8, [x0, #0x8f4]
+ 9dd1154: 140316c7     	b	0x9e96c70 <_ZdlPvSt11align_val_t+0x2022b8>
+ 9dd1158: f9474000     	ldr	x0, [x0, #0xe80]
+ 9dd115c: f9400008     	ldr	x8, [x0]
+ 9dd1160: f9407101     	ldr	x1, [x8, #0xe0]
+ 9dd1164: d61f0020     	br	x1
+ 9dd1168: b9400829     	ldr	w9, [x1, #0x8]
+ 9dd116c: f940002a     	ldr	x10, [x1]
+ 9dd1170: 52800028     	mov	w8, #0x1                // =1
+ 9dd1174: b90a1008     	str	w8, [x0, #0xa10]
+ 9dd1178: b90a0009     	str	w9, [x0, #0xa00]
+ 9dd117c: f904fc0a     	str	x10, [x0, #0x9f8]
+ 9dd1180: d65f03c0     	ret
+ 9dd1184: 52800048     	mov	w8, #0x2                // =2
+ 9dd1188: f9050401     	str	x1, [x0, #0xa08]
+ 9dd118c: b90a1008     	str	w8, [x0, #0xa10]
+    --- slot 19 (0xa899780) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a899780: 17d7f58c     	b	0x9e96db0 <_ZdlPvSt11align_val_t+0x2023f8>
+ a899784: d10383ff     	sub	sp, sp, #0xe0
+ a899788: a90a7bfd     	stp	x29, x30, [sp, #0xa0]
+ a89978c: a90b5ff8     	stp	x24, x23, [sp, #0xb0]
+ a899790: a90c57f6     	stp	x22, x21, [sp, #0xc0]
+ a899794: a90d4ff4     	stp	x20, x19, [sp, #0xd0]
+ a899798: 910283fd     	add	x29, sp, #0xa0
+ a89979c: d53bd056     	mrs	x22, TPIDR_EL0
+ a8997a0: 528daee9     	mov	w9, #0x6d77             // =28023
+ a8997a4: d10083aa     	sub	x10, x29, #0x20
+ a8997a8: f94016c8     	ldr	x8, [x22, #0x28]
+ a8997ac: 72bdcd29     	movk	w9, #0xee69, lsl #16
+ a8997b0: aa0403f3     	mov	x19, x4
+ a8997b4: 6b09005f     	cmp	w2, w9
+ a8997b8: 91004157     	add	x23, x10, #0x10
+ a8997bc: f81f83a8     	stur	x8, [x29, #-0x8]
+ a8997c0: 5400056d     	b.le	0xa89986c <_ZdlPvSt11align_val_t+0xc04eb4>
+ a8997c4: 5284cc48     	mov	w8, #0x2662             // =9826
+ a8997c8: 72a55228     	movk	w8, #0x2a91, lsl #16
+    --- slot 20 (0xa899784) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a899784: d10383ff     	sub	sp, sp, #0xe0
+ a899788: a90a7bfd     	stp	x29, x30, [sp, #0xa0]
+ a89978c: a90b5ff8     	stp	x24, x23, [sp, #0xb0]
+ a899790: a90c57f6     	stp	x22, x21, [sp, #0xc0]
+ a899794: a90d4ff4     	stp	x20, x19, [sp, #0xd0]
+ a899798: 910283fd     	add	x29, sp, #0xa0
+ a89979c: d53bd056     	mrs	x22, TPIDR_EL0
+ a8997a0: 528daee9     	mov	w9, #0x6d77             // =28023
+ a8997a4: d10083aa     	sub	x10, x29, #0x20
+ a8997a8: f94016c8     	ldr	x8, [x22, #0x28]
+ a8997ac: 72bdcd29     	movk	w9, #0xee69, lsl #16
+ a8997b0: aa0403f3     	mov	x19, x4
+ a8997b4: 6b09005f     	cmp	w2, w9
+ a8997b8: 91004157     	add	x23, x10, #0x10
+ a8997bc: f81f83a8     	stur	x8, [x29, #-0x8]
+ a8997c0: 5400056d     	b.le	0xa89986c <_ZdlPvSt11align_val_t+0xc04eb4>
+ a8997c4: 5284cc48     	mov	w8, #0x2662             // =9826
+ a8997c8: 72a55228     	movk	w8, #0x2a91, lsl #16
+ a8997cc: 6b08005f     	cmp	w2, w8
+    --- slot 21 (0x8958028) ---
+00000000088b5db8 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus>:
+ 8958028: d65f03c0     	ret
+ 895802c: a9007d1f     	stp	xzr, xzr, [x8]
+ 8958030: f900091f     	str	xzr, [x8, #0x10]
+ 8958034: d65f03c0     	ret
+ 8958038: a9007d1f     	stp	xzr, xzr, [x8]
+ 895803c: f900091f     	str	xzr, [x8, #0x10]
+ 8958040: d65f03c0     	ret
+ 8958044: d65f03c0     	ret
+ 8958048: 52800020     	mov	w0, #0x1                // =1
+ 895804c: d65f03c0     	ret
+ 8958050: d65f03c0     	ret
+ 8958054: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 8958058: f9000bf3     	str	x19, [sp, #0x10]
+ 895805c: 910003fd     	mov	x29, sp
+ 8958060: aa0003f3     	mov	x19, x0
+ 8958064: b00570c8     	adrp	x8, 0x13771000 <_ZTINSt6__ndk110__function6__baseIFvNS_8functionIFvvEEEEEE+0x71d8>
+ 8958068: 912ec108     	add	x8, x8, #0xbb0
+ 895806c: f9000008     	str	x8, [x0]
+ 8958070: 91042000     	add	x0, x0, #0x108
+    --- slot 22 (0x9dd1168) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd1168: b9400829     	ldr	w9, [x1, #0x8]
+ 9dd116c: f940002a     	ldr	x10, [x1]
+ 9dd1170: 52800028     	mov	w8, #0x1                // =1
+ 9dd1174: b90a1008     	str	w8, [x0, #0xa10]
+ 9dd1178: b90a0009     	str	w9, [x0, #0xa00]
+ 9dd117c: f904fc0a     	str	x10, [x0, #0x9f8]
+ 9dd1180: d65f03c0     	ret
+ 9dd1184: 52800048     	mov	w8, #0x2                // =2
+ 9dd1188: f9050401     	str	x1, [x0, #0xa08]
+ 9dd118c: b90a1008     	str	w8, [x0, #0xa10]
+ 9dd1190: d65f03c0     	ret
+ 9dd1194: d101c3ff     	sub	sp, sp, #0x70
+ 9dd1198: a9047bfd     	stp	x29, x30, [sp, #0x40]
+ 9dd119c: f9002bf5     	str	x21, [sp, #0x50]
+ 9dd11a0: a9064ff4     	stp	x20, x19, [sp, #0x60]
+ 9dd11a4: 910103fd     	add	x29, sp, #0x40
+ 9dd11a8: d53bd055     	mrs	x21, TPIDR_EL0
+ 9dd11ac: aa0103f3     	mov	x19, x1
+ 9dd11b0: aa0003f4     	mov	x20, x0
+    --- slot 23 (0x9dd1184) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd1184: 52800048     	mov	w8, #0x2                // =2
+ 9dd1188: f9050401     	str	x1, [x0, #0xa08]
+ 9dd118c: b90a1008     	str	w8, [x0, #0xa10]
+ 9dd1190: d65f03c0     	ret
+ 9dd1194: d101c3ff     	sub	sp, sp, #0x70
+ 9dd1198: a9047bfd     	stp	x29, x30, [sp, #0x40]
+ 9dd119c: f9002bf5     	str	x21, [sp, #0x50]
+ 9dd11a0: a9064ff4     	stp	x20, x19, [sp, #0x60]
+ 9dd11a4: 910103fd     	add	x29, sp, #0x40
+ 9dd11a8: d53bd055     	mrs	x21, TPIDR_EL0
+ 9dd11ac: aa0103f3     	mov	x19, x1
+ 9dd11b0: aa0003f4     	mov	x20, x0
+ 9dd11b4: f94016a8     	ldr	x8, [x21, #0x28]
+ 9dd11b8: d10063a0     	sub	x0, x29, #0x18
+ 9dd11bc: 2a1f03e1     	mov	w1, wzr
+ 9dd11c0: f81f83a8     	stur	x8, [x29, #-0x8]
+ 9dd11c4: 95297b39     	bl	0xe82fea8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x288c66c>
+ 9dd11c8: 910003e0     	mov	x0, sp
+ 9dd11cc: 52800021     	mov	w1, #0x1                // =1
+    --- slot 24 (0xa88d87c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d87c: f9446c00     	ldr	x0, [x0, #0x8d8]
+ a88d880: 17f59042     	b	0xa5f1988 <_ZdlPvSt11align_val_t+0x95cfd0>
+ a88d884: f9446c00     	ldr	x0, [x0, #0x8d8]
+ a88d888: 17f59058     	b	0xa5f19e8 <_ZdlPvSt11align_val_t+0x95d030>
+ a88d88c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a88d890: f9000bf3     	str	x19, [sp, #0x10]
+ a88d894: 910003fd     	mov	x29, sp
+ a88d898: aa0003f3     	mov	x19, x0
+ a88d89c: 9125a000     	add	x0, x0, #0x968
+ a88d8a0: 94fe1332     	bl	0xe812568 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286ed2c>
+ a88d8a4: 52800028     	mov	w8, #0x1                // =1
+ a88d8a8: 39258268     	strb	w8, [x19, #0x960]
+ a88d8ac: f9400bf3     	ldr	x19, [sp, #0x10]
+ a88d8b0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a88d8b4: d65f03c0     	ret
+ a88d8b8: d10103ff     	sub	sp, sp, #0x40
+ a88d8bc: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ a88d8c0: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ a88d8c4: 910083fd     	add	x29, sp, #0x20
+    --- slot 25 (0xa88d884) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a88d884: f9446c00     	ldr	x0, [x0, #0x8d8]
+ a88d888: 17f59058     	b	0xa5f19e8 <_ZdlPvSt11align_val_t+0x95d030>
+ a88d88c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a88d890: f9000bf3     	str	x19, [sp, #0x10]
+ a88d894: 910003fd     	mov	x29, sp
+ a88d898: aa0003f3     	mov	x19, x0
+ a88d89c: 9125a000     	add	x0, x0, #0x968
+ a88d8a0: 94fe1332     	bl	0xe812568 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286ed2c>
+ a88d8a4: 52800028     	mov	w8, #0x1                // =1
+ a88d8a8: 39258268     	strb	w8, [x19, #0x960]
+ a88d8ac: f9400bf3     	ldr	x19, [sp, #0x10]
+ a88d8b0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a88d8b4: d65f03c0     	ret
+ a88d8b8: d10103ff     	sub	sp, sp, #0x40
+ a88d8bc: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ a88d8c0: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ a88d8c4: 910083fd     	add	x29, sp, #0x20
+ a88d8c8: d53bd054     	mrs	x20, TPIDR_EL0
+ a88d8cc: aa0003f3     	mov	x19, x0
+  VTable @ 0x139832b0 (offset_to_top=-2224)
+========================================================================
+RTTI TARGET: 21TradeScreenController
+  _ZTS @ 0x2d8c146
+  _ZTI matches: ['0x139852e0']
+  VTable @ 0x139832d0 (offset_to_top=0)
+    [  0] 0xa6584d0  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 48 99 04 F0
+    [  1] 0xa6585b8  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 48 99 04 F0
+    [  2] 0x9e96ce4  C0 03 5F D6 FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9
+    [  3] 0x9dd0400  FF C3 02 D1 E8 2B 00 FD FD 7B 06 A9 FA 67 07 A9
+    [  4] 0x9e95d9c  FD 7B BC A9 F7 0B 00 F9 F6 57 02 A9 F4 4F 03 A9
+    [  5] 0x9e96c60  1F 01 00 39 1F 61 00 39 C0 03 5F D6 C0 03 5F D6
+    [  6] 0x9e96c6c  C0 03 5F D6 FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9
+    [  7] 0x9dd110c  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  8] 0x9e95744  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 13 A8 43 F9
+    [  9] 0x9e95784  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 13 A8 43 F9
+    [ 10] 0xa88d8b8  FF 03 01 D1 FD 7B 02 A9 F4 4F 03 A9 FD 83 00 91
+    [ 11] 0xa88d950  FF 03 01 D1 FD 7B 02 A9 F3 1B 00 F9 FD 83 00 91
+    [ 12] 0x9e957cc  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 08 A8 43 F9
+    [ 13] 0xa88d65c  FF 03 03 D1 FD 7B 09 A9 F5 53 00 F9 F4 4F 0B A9
+    [ 14] 0x9e95830  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 15] 0x8958024  C0 03 5F D6 C0 03 5F D6 1F 7D 00 A9 1F 09 00 F9
+    [ 16] 0xa6587a0  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 17] 0xa88d88c  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 18] 0x9dd1144  3F 04 00 71 61 00 00 54 28 00 80 52 08 D0 23 39
+    [ 19] 0xa899780  8C F5 D7 17 FF 83 03 D1 FD 7B 0A A9 F8 5F 0B A9
+    [ 20] 0xa899784  FF 83 03 D1 FD 7B 0A A9 F8 5F 0B A9 F6 57 0C A9
+    [ 21] 0x8958028  C0 03 5F D6 1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6
+    [ 22] 0x9dd1168  29 08 40 B9 2A 00 40 F9 28 00 80 52 08 10 0A B9
+    [ 23] 0x9dd1184  48 00 80 52 01 04 05 F9 08 10 0A B9 C0 03 5F D6
+    [ 24] 0xa88d87c  00 6C 44 F9 42 90 F5 17 00 6C 44 F9 58 90 F5 17
+    [ 25] 0xa88d884  00 6C 44 F9 58 90 F5 17 FD 7B BE A9 F3 0B 00 F9
+    [ 26] 0x9e977e8  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 27] 0xa6586c0  FF 83 01 D1 FD 7B 03 A9 F5 23 00 F9 F4 4F 05 A9
+    [ 28] 0x895802c  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 1F 7D 00 A9
+    [ 29] 0x8958038  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 C0 03 5F D6
+    [ 30] 0x8958044  C0 03 5F D6 20 00 80 52 C0 03 5F D6 C0 03 5F D6
+    [ 31] 0x9e98740  20 00 80 52 C0 03 5F D6 C0 03 5F D6 E0 03 1F 2A
+    [ 32] 0x8958048  20 00 80 52 C0 03 5F D6 C0 03 5F D6 FD 7B BE A9
+    [ 33] 0xa88d874  00 6C 44 F9 C3 43 F5 17 00 6C 44 F9 42 90 F5 17
+    [ 34] 0x9ea4600  00 68 40 F9 C0 03 5F D6 C0 03 5F D6 C0 03 5F D6
+    [ 35] 0x9ea4608  C0 03 5F D6 C0 03 5F D6 C0 03 5F D6 08 D1 04 F0
+    [ 36] 0x9ea4610  C0 03 5F D6 08 D1 04 F0 08 61 3A 91 01 08 00 B9
+    [ 37] 0x9ea460c  C0 03 5F D6 C0 03 5F D6 08 D1 04 F0 08 61 3A 91
+    [ 38] 0xa89d058  08 E8 48 B9 1F 0D 00 71 E0 07 9F 1A C0 03 5F D6
+    [ 39] 0x9dd6ea4  20 00 80 52 C0 03 5F D6 FF 83 01 D1 FD 7B 03 A9
+    [ 40] 0xa65a784  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F3 03 00 AA
+    [ 41] 0xa895314  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 08 EC 48 B9
+    [ 42] 0xa895388  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 08 00 40 F9
+    [ 43] 0xa8953d0  08 EC 48 B9 1F 05 00 71 61 01 00 54 FD 7B BF A9
+    [ 44] 0x9dd73f0  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 45] 0xa89541c  E0 03 08 AA 21 F4 FB B0 21 88 23 91 42 03 80 52
+    [ 46] 0x9dd3b6c  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 47] 0xa895444  E0 03 08 AA 61 E0 FB 90 21 0C 3F 91 22 03 80 52
+    [ 48] 0x9dd3c98  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [ 49] 0x9dd3e5c  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 09 00 40 F9
+    [ 50] 0xa895464  1F 7D 00 A9 1F 09 00 F9 C0 03 5F D6 E0 03 08 AA
+    [ 51] 0xa89d768  00 6C 44 F9 4F C6 F5 17 FF 43 02 D1 FD 7B 06 A9
+    [ 52] 0xa8965c4  FF 83 06 D1 FD 7B 15 A9 FC B3 00 F9 F8 5F 17 A9
+    [ 53] 0x9dd75f8  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [ 54] 0x9dd1ab4  FF 03 02 D1 FD 7B 04 A9 F8 5F 05 A9 F6 57 06 A9
+    [ 55] 0x9dd1bc0  FF 03 04 D1 FD 7B 0C A9 F7 6B 00 F9 F6 57 0E A9
+    [ 56] 0x9dd1d38  FF 03 02 D1 FD 7B 04 A9 F8 5F 05 A9 F6 57 06 A9
+    [ 57] 0x9dd1e44  FF 43 03 D1 FD 7B 09 A9 F8 5F 0A A9 F6 57 0B A9
+    [ 58] 0x9dd32e8  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [ 59] 0x9dd3680  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 60] 0x9dd38fc  FF 43 02 D1 FD 7B 05 A9 F7 33 00 F9 F6 57 07 A9
+    [ 61] 0x9dd3ecc  FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9 FD 03 00 91
+    [ 62] 0x9dd4020  FF C3 01 D1 FD 7B 03 A9 F7 23 00 F9 F6 57 05 A9
+    [ 63] 0x9dd410c  FD 7B BF A9 FD 03 00 91 08 00 40 F9 08 E9 40 F9
+    [ 64] 0x9dd412c  FF C3 01 D1 FD 7B 03 A9 F7 23 00 F9 F6 57 05 A9
+    [ 65] 0x9dd42e8  FF 83 01 D1 FD 7B 02 A9 F7 1B 00 F9 F6 57 04 A9
+    [ 66] 0x9dd42e0  E0 03 1F 2A C0 03 5F D6 FF 83 01 D1 FD 7B 02 A9
+    [ 67] 0x9dd4bdc  29 00 40 39 2A 04 40 F9 E8 03 1F 2A 2B FD 41 D3
+    [ 68] 0x9dd4ca8  FD 7B BF A9 FD 03 00 91 BE F0 FF 97 C1 20 05 F0
+    [ 69] 0x9dd4cc4  FF 03 01 D1 FD 7B 02 A9 F4 4F 03 A9 FD 83 00 91
+    [ 70] 0x9dd4e04  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F4 03 00 AA
+    [ 71] 0x9dd504c  FF 03 07 D1 E8 AB 00 FD FD 7B 16 A9 FC 6F 17 A9
+    [ 72] 0x9dd3b00  BF F4 FF 17 FD 7B BD A9 F5 0B 00 F9 F4 4F 02 A9
+    [ 73] 0xa6587d0  FF 83 03 D1 FD 7B 0B A9 F6 57 0C A9 F4 4F 0D A9
+    [ 74] 0xa659a94  FF C3 03 D1 FD 7B 0C A9 F5 6B 00 F9 F4 4F 0E A9
+    [ 75] 0x9dd709c  FF 43 02 D1 FD 7B 07 A9 F4 4F 08 A9 FD C3 01 91
+    [ 76] 0x9dd7268  FF 43 01 D1 FD 7B 02 A9 F6 57 03 A9 F4 4F 04 A9
+    [ 77] 0x9dd7684  E0 03 1F 2A C0 03 5F D6 FF 83 01 D1 FD 7B 02 A9
+    [end at slot 78: 0xfffffffffffff750]
+    --- slot 0 (0xa6584d0) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a6584d0: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a6584d4: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ a6584d8: 910003fd     	mov	x29, sp
+ a6584dc: f0049948     	adrp	x8, 0x13983000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x6c88>
+ a6584e0: 910b4108     	add	x8, x8, #0x2d0
+ a6584e4: f9475014     	ldr	x20, [x0, #0xea0]
+ a6584e8: aa0003f3     	mov	x19, x0
+ a6584ec: f9000008     	str	x8, [x0]
+ a6584f0: 910a0108     	add	x8, x8, #0x280
+ a6584f4: f9045808     	str	x8, [x0, #0x8b0]
+ a6584f8: b40000b4     	cbz	x20, 0xa65850c <_ZdlPvSt11align_val_t+0x9c3b54>
+ a6584fc: 91002281     	add	x1, x20, #0x8
+ a658500: 92800000     	mov	x0, #-0x1               // =-1
+ a658504: 9788fc0f     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+ a658508: b40000a0     	cbz	x0, 0xa65851c <_ZdlPvSt11align_val_t+0x9c3b64>
+ a65850c: aa1303e0     	mov	x0, x19
+ a658510: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ a658514: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a658518: 17dddede     	b	0x9dd0090 <_ZdlPvSt11align_val_t+0x13b6d8>
+    --- slot 1 (0xa6585b8) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a6585b8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a6585bc: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ a6585c0: 910003fd     	mov	x29, sp
+ a6585c4: f0049948     	adrp	x8, 0x13983000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x6c88>
+ a6585c8: 910b4108     	add	x8, x8, #0x2d0
+ a6585cc: f9475014     	ldr	x20, [x0, #0xea0]
+ a6585d0: aa0003f3     	mov	x19, x0
+ a6585d4: f9000008     	str	x8, [x0]
+ a6585d8: 910a0108     	add	x8, x8, #0x280
+ a6585dc: f9045808     	str	x8, [x0, #0x8b0]
+ a6585e0: b40000b4     	cbz	x20, 0xa6585f4 <_ZdlPvSt11align_val_t+0x9c3c3c>
+ a6585e4: 91002281     	add	x1, x20, #0x8
+ a6585e8: 92800000     	mov	x0, #-0x1               // =-1
+ a6585ec: 9788fbd5     	bl	0x8897540 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x46b8>
+ a6585f0: b40000e0     	cbz	x0, 0xa65860c <_ZdlPvSt11align_val_t+0x9c3c54>
+ a6585f4: aa1303e0     	mov	x0, x19
+ a6585f8: 97dddea6     	bl	0x9dd0090 <_ZdlPvSt11align_val_t+0x13b6d8>
+ a6585fc: aa1303e0     	mov	x0, x19
+ a658600: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+    --- slot 2 (0x9e96ce4) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96ce4: d65f03c0     	ret
+ 9e96ce8: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96cec: f9000bf5     	str	x21, [sp, #0x10]
+ 9e96cf0: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96cf4: 910003fd     	mov	x29, sp
+ 9e96cf8: f943a814     	ldr	x20, [x0, #0x750]
+ 9e96cfc: f943ac15     	ldr	x21, [x0, #0x758]
+ 9e96d00: eb15029f     	cmp	x20, x21
+ 9e96d04: 540001c0     	b.eq	0x9e96d3c <_ZdlPvSt11align_val_t+0x202384>
+ 9e96d08: 2a1f03f3     	mov	w19, wzr
+ 9e96d0c: f8410680     	ldr	x0, [x20], #0x10
+ 9e96d10: f9400008     	ldr	x8, [x0]
+ 9e96d14: f9400d08     	ldr	x8, [x8, #0x18]
+ 9e96d18: d63f0100     	blr	x8
+ 9e96d1c: eb15029f     	cmp	x20, x21
+ 9e96d20: 2a130013     	orr	w19, w0, w19
+ 9e96d24: 54ffff41     	b.ne	0x9e96d0c <_ZdlPvSt11align_val_t+0x202354>
+ 9e96d28: 2a1303e0     	mov	w0, w19
+ 9e96d2c: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+    --- slot 3 (0x9dd0400) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd0400: d102c3ff     	sub	sp, sp, #0xb0
+ 9dd0404: fd002be8     	str	d8, [sp, #0x50]
+ 9dd0408: a9067bfd     	stp	x29, x30, [sp, #0x60]
+ 9dd040c: a90767fa     	stp	x26, x25, [sp, #0x70]
+ 9dd0410: a9085ff8     	stp	x24, x23, [sp, #0x80]
+ 9dd0414: a90957f6     	stp	x22, x21, [sp, #0x90]
+ 9dd0418: a90a4ff4     	stp	x20, x19, [sp, #0xa0]
+ 9dd041c: 910183fd     	add	x29, sp, #0x60
+ 9dd0420: d53bd058     	mrs	x24, TPIDR_EL0
+ 9dd0424: aa0003f3     	mov	x19, x0
+ 9dd0428: 91372000     	add	x0, x0, #0xdc8
+ 9dd042c: f9401708     	ldr	x8, [x24, #0x28]
+ 9dd0430: f81e83a8     	stur	x8, [x29, #-0x18]
+ 9dd0434: 94016feb     	bl	0x9e2c3e0 <_ZdlPvSt11align_val_t+0x197a28>
+ 9dd0438: 9100a3e8     	add	x8, sp, #0x28
+ 9dd043c: 91372260     	add	x0, x19, #0xdc8
+ 9dd0440: 94013bd5     	bl	0x9e1f394 <_ZdlPvSt11align_val_t+0x18a9dc>
+ 9dd0444: aa1303e0     	mov	x0, x19
+ 9dd0448: 942af565     	bl	0xa88d9dc <_ZdlPvSt11align_val_t+0xbf9024>
+    --- slot 4 (0x9e95d9c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95d9c: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+ 9e95da0: f9000bf7     	str	x23, [sp, #0x10]
+ 9e95da4: a90257f6     	stp	x22, x21, [sp, #0x20]
+ 9e95da8: a9034ff4     	stp	x20, x19, [sp, #0x30]
+ 9e95dac: 910003fd     	mov	x29, sp
+ 9e95db0: f943a808     	ldr	x8, [x0, #0x750]
+ 9e95db4: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e95db8: aa0003f3     	mov	x19, x0
+ 9e95dbc: aa0103f5     	mov	x21, x1
+ 9e95dc0: 2a1f03f4     	mov	w20, wzr
+ 9e95dc4: eb16011f     	cmp	x8, x22
+ 9e95dc8: 540002a0     	b.eq	0x9e95e1c <_ZdlPvSt11align_val_t+0x201464>
+ 9e95dcc: 91004117     	add	x23, x8, #0x10
+ 9e95dd0: f85f02e0     	ldur	x0, [x23, #-0x10]
+ 9e95dd4: aa1503e1     	mov	x1, x21
+ 9e95dd8: f9400008     	ldr	x8, [x0]
+ 9e95ddc: f9401108     	ldr	x8, [x8, #0x20]
+ 9e95de0: d63f0100     	blr	x8
+ 9e95de4: 2a140014     	orr	w20, w0, w20
+    --- slot 5 (0x9e96c60) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96c60: 3900011f     	strb	wzr, [x8]
+ 9e96c64: 3900611f     	strb	wzr, [x8, #0x18]
+ 9e96c68: d65f03c0     	ret
+ 9e96c6c: d65f03c0     	ret
+ 9e96c70: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96c74: a90157f6     	stp	x22, x21, [sp, #0x10]
+ 9e96c78: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96c7c: 910003fd     	mov	x29, sp
+ 9e96c80: f943a815     	ldr	x21, [x0, #0x750]
+ 9e96c84: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e96c88: eb1602bf     	cmp	x21, x22
+ 9e96c8c: 54000200     	b.eq	0x9e96ccc <_ZdlPvSt11align_val_t+0x202314>
+ 9e96c90: 2a0103f3     	mov	w19, w1
+ 9e96c94: 2a1f03f4     	mov	w20, wzr
+ 9e96c98: f84106a0     	ldr	x0, [x21], #0x10
+ 9e96c9c: 2a1303e1     	mov	w1, w19
+ 9e96ca0: f9400008     	ldr	x8, [x0]
+ 9e96ca4: f9404908     	ldr	x8, [x8, #0x90]
+ 9e96ca8: d63f0100     	blr	x8
+    --- slot 6 (0x9e96c6c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e96c6c: d65f03c0     	ret
+ 9e96c70: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ 9e96c74: a90157f6     	stp	x22, x21, [sp, #0x10]
+ 9e96c78: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ 9e96c7c: 910003fd     	mov	x29, sp
+ 9e96c80: f943a815     	ldr	x21, [x0, #0x750]
+ 9e96c84: f943ac16     	ldr	x22, [x0, #0x758]
+ 9e96c88: eb1602bf     	cmp	x21, x22
+ 9e96c8c: 54000200     	b.eq	0x9e96ccc <_ZdlPvSt11align_val_t+0x202314>
+ 9e96c90: 2a0103f3     	mov	w19, w1
+ 9e96c94: 2a1f03f4     	mov	w20, wzr
+ 9e96c98: f84106a0     	ldr	x0, [x21], #0x10
+ 9e96c9c: 2a1303e1     	mov	w1, w19
+ 9e96ca0: f9400008     	ldr	x8, [x0]
+ 9e96ca4: f9404908     	ldr	x8, [x8, #0x90]
+ 9e96ca8: d63f0100     	blr	x8
+ 9e96cac: eb1602bf     	cmp	x21, x22
+ 9e96cb0: 2a140014     	orr	w20, w0, w20
+ 9e96cb4: 54ffff21     	b.ne	0x9e96c98 <_ZdlPvSt11align_val_t+0x2022e0>
+    --- slot 7 (0x9dd110c) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9dd110c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9dd1110: f9000bf3     	str	x19, [sp, #0x10]
+ 9dd1114: 910003fd     	mov	x29, sp
+ 9dd1118: aa0003f3     	mov	x19, x0
+ 9dd111c: 942ac9d5     	bl	0xa883870 <_ZdlPvSt11align_val_t+0xbeeeb8>
+ 9dd1120: f944f260     	ldr	x0, [x19, #0x9e0]
+ 9dd1124: 2a1f03e1     	mov	w1, wzr
+ 9dd1128: 941f1a10     	bl	0xa597968 <_ZdlPvSt11align_val_t+0x902fb0>
+ 9dd112c: f9400268     	ldr	x8, [x19]
+ 9dd1130: f940d501     	ldr	x1, [x8, #0x1a8]
+ 9dd1134: aa1303e0     	mov	x0, x19
+ 9dd1138: f9400bf3     	ldr	x19, [sp, #0x10]
+ 9dd113c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9dd1140: d61f0020     	br	x1
+ 9dd1144: 7100043f     	cmp	w1, #0x1
+ 9dd1148: 54000061     	b.ne	0x9dd1154 <_ZdlPvSt11align_val_t+0x13c79c>
+ 9dd114c: 52800028     	mov	w8, #0x1                // =1
+ 9dd1150: 3923d008     	strb	w8, [x0, #0x8f4]
+ 9dd1154: 140316c7     	b	0x9e96c70 <_ZdlPvSt11align_val_t+0x2022b8>
+    --- slot 8 (0x9e95744) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95744: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95748: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9574c: 910003fd     	mov	x29, sp
+ 9e95750: f943a813     	ldr	x19, [x0, #0x750]
+ 9e95754: f943ac14     	ldr	x20, [x0, #0x758]
+ 9e95758: eb14027f     	cmp	x19, x20
+ 9e9575c: 540000e0     	b.eq	0x9e95778 <_ZdlPvSt11align_val_t+0x200dc0>
+ 9e95760: f8410660     	ldr	x0, [x19], #0x10
+ 9e95764: f9400008     	ldr	x8, [x0]
+ 9e95768: f9402108     	ldr	x8, [x8, #0x40]
+ 9e9576c: d63f0100     	blr	x8
+ 9e95770: eb14027f     	cmp	x19, x20
+ 9e95774: 54ffff61     	b.ne	0x9e95760 <_ZdlPvSt11align_val_t+0x200da8>
+ 9e95778: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ 9e9577c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9e95780: d65f03c0     	ret
+ 9e95784: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95788: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9578c: 910003fd     	mov	x29, sp
+    --- slot 9 (0x9e95784) ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ 9e95784: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 9e95788: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ 9e9578c: 910003fd     	mov	x29, sp
+ 9e95790: f943a813     	ldr	x19, [x0, #0x750]
+ 9e95794: f943ac14     	ldr	x20, [x0, #0x758]
+ 9e95798: eb14027f     	cmp	x19, x20
+ 9e9579c: 540000e0     	b.eq	0x9e957b8 <_ZdlPvSt11align_val_t+0x200e00>
+ 9e957a0: f8410660     	ldr	x0, [x19], #0x10
+ 9e957a4: f9400008     	ldr	x8, [x0]
+ 9e957a8: f9402508     	ldr	x8, [x8, #0x48]
+ 9e957ac: d63f0100     	blr	x8
+ 9e957b0: eb14027f     	cmp	x19, x20
+ 9e957b4: 54ffff61     	b.ne	0x9e957a0 <_ZdlPvSt11align_val_t+0x200de8>
+ 9e957b8: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ 9e957bc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 9e957c0: d65f03c0     	ret
+ 9e957c4: 52800200     	mov	w0, #0x10               // =16
+ 9e957c8: d65f03c0     	ret
+ 9e957cc: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+  VTable @ 0x13983550 (offset_to_top=-2224)
+========================================================================
+RTTI TARGET: 26TradeContainerManagerModel
+  _ZTS @ 0x33bd48e
+  _ZTI matches: ['0x13d36a58']
+  VTable @ 0x13d36300 (offset_to_top=0)
+    [  0] 0x101683d8  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  1] 0x1016843c  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  2] 0x1015f34c  00 40 41 39 C0 03 5F D6 01 40 01 39 C0 03 5F D6
+    [  3] 0x1015f354  01 40 01 39 C0 03 5F D6 00 44 41 39 C0 03 5F D6
+    [  4] 0x1015f35c  00 44 41 39 C0 03 5F D6 FF C3 00 D1 FD 7B 01 A9
+    [  5] 0x1015f364  FF C3 00 D1 FD 7B 01 A9 F4 4F 02 A9 FD 43 00 91
+    [  6] 0x1015f3dc  FF 83 02 D1 FD 7B 06 A9 F7 3B 00 F9 F6 57 08 A9
+    [  7] 0x1015f93c  FF 43 02 D1 FD 7B 04 A9 F9 2B 00 F9 F8 5F 06 A9
+    [  8] 0x10168de4  FF C3 01 D1 FD 7B 03 A9 F8 5F 04 A9 F6 57 05 A9
+    [  9] 0x101690a8  FF C3 01 D1 FD 7B 03 A9 F7 23 00 F9 F6 57 05 A9
+    [ 10] 0x10169498  FF 83 01 D1 FD 7B 03 A9 F5 23 00 F9 F4 4F 05 A9
+    [ 11] 0x10166710  C0 03 5F D6 FF 43 05 D1 FD 7B 0F A9 FC 6F 10 A9
+    [ 12] 0x1015fbf4  C0 03 5F D6 E0 03 1F AA C0 03 5F D6 FD 7B BC A9
+    [ 13] 0x1015fbf8  E0 03 1F AA C0 03 5F D6 FD 7B BC A9 F8 5F 01 A9
+    [ 14] 0x1015eda4  FF 83 02 D1 FD 7B 06 A9 F8 5F 07 A9 F6 57 08 A9
+    [ 15] 0x1015f270  FF 43 01 D1 FD 7B 02 A9 F5 1B 00 F9 F4 4F 04 A9
+    [ 16] 0x101697e0  C0 03 5F D6 FF 03 02 D1 FD 7B 02 A9 FB 1B 00 F9
+    [ 17] 0x90ce138  E0 03 1F 2A C0 03 5F D6 FD 7B BE A9 F3 0B 00 F9
+    [ 18] 0x1015f790  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F4 03 00 AA
+    [ 19] 0x1015f7ec  FD 7B BF A9 FD 03 00 91 00 18 40 F9 C0 10 02 94
+    [ 20] 0x1015f808  FD 7B BF A9 FD 03 00 91 00 18 40 F9 83 8C F0 97
+    [ 21] 0x1015f828  FD 7B BF A9 FD 03 00 91 00 18 40 F9 97 70 02 94
+    [ 22] 0x101696b8  E8 0F 1D FC FD FB 00 A9 F5 0F 00 F9 F4 4F 02 A9
+    [ 23] 0x101684a8  FF 43 04 D1 FD 7B 0B A9 FC 6F 0C A9 FA 67 0D A9
+    [ 24] 0x10166e20  FD 7B BE A9 F4 4F 01 A9 FD 03 00 91 F3 03 00 AA
+    [end at slot 25: 0x0]
+    --- slot 0 (0x101683d8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+101683d8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+101683dc: f9000bf3     	str	x19, [sp, #0x10]
+101683e0: 910003fd     	mov	x29, sp
+101683e4: aa0003f3     	mov	x19, x0
+101683e8: f9401800     	ldr	x0, [x0, #0x30]
+101683ec: d001de68     	adrp	x8, 0x13d36000 <_ZTINSt6__ndk110__function6__baseIFvNS_6vectorIhNS_9allocatorIhEEEEmmiNS_8functionIFvmbEEEEEE+0x17508>
+101683f0: 910c0108     	add	x8, x8, #0x300
+101683f4: f9000268     	str	x8, [x19]
+101683f8: 97f06bf7     	bl	0xfd833d4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3ddfb98>
+101683fc: f9400008     	ldr	x8, [x0]
+10168400: f940a908     	ldr	x8, [x8, #0x150]
+10168404: d63f0100     	blr	x8
+10168408: f9400008     	ldr	x8, [x0]
+1016840c: f940a261     	ldr	x1, [x19, #0x140]
+10168410: f940fd08     	ldr	x8, [x8, #0x1f8]
+10168414: 2a1f03e2     	mov	w2, wzr
+10168418: d63f0100     	blr	x8
+1016841c: b4000060     	cbz	x0, 0x10168428 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c4bec>
+10168420: aa1f03e1     	mov	x1, xzr
+    --- slot 1 (0x1016843c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1016843c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+10168440: f9000bf3     	str	x19, [sp, #0x10]
+10168444: 910003fd     	mov	x29, sp
+10168448: aa0003f3     	mov	x19, x0
+1016844c: f9401800     	ldr	x0, [x0, #0x30]
+10168450: d001de68     	adrp	x8, 0x13d36000 <_ZTINSt6__ndk110__function6__baseIFvNS_6vectorIhNS_9allocatorIhEEEEmmiNS_8functionIFvmbEEEEEE+0x17508>
+10168454: 910c0108     	add	x8, x8, #0x300
+10168458: f9000268     	str	x8, [x19]
+1016845c: 97f06bde     	bl	0xfd833d4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3ddfb98>
+10168460: f9400008     	ldr	x8, [x0]
+10168464: f940a908     	ldr	x8, [x8, #0x150]
+10168468: d63f0100     	blr	x8
+1016846c: f9400008     	ldr	x8, [x0]
+10168470: f940a261     	ldr	x1, [x19, #0x140]
+10168474: f940fd08     	ldr	x8, [x8, #0x1f8]
+10168478: 2a1f03e2     	mov	w2, wzr
+1016847c: d63f0100     	blr	x8
+10168480: b4000060     	cbz	x0, 0x1016848c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c4c50>
+10168484: aa1f03e1     	mov	x1, xzr
+    --- slot 2 (0x1015f34c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f34c: 39414000     	ldrb	w0, [x0, #0x50]
+1015f350: d65f03c0     	ret
+1015f354: 39014001     	strb	w1, [x0, #0x50]
+1015f358: d65f03c0     	ret
+1015f35c: 39414400     	ldrb	w0, [x0, #0x51]
+1015f360: d65f03c0     	ret
+1015f364: d100c3ff     	sub	sp, sp, #0x30
+1015f368: a9017bfd     	stp	x29, x30, [sp, #0x10]
+1015f36c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+1015f370: 910043fd     	add	x29, sp, #0x10
+1015f374: d53bd054     	mrs	x20, TPIDR_EL0
+1015f378: f9401688     	ldr	x8, [x20, #0x28]
+1015f37c: f90007e8     	str	x8, [sp, #0x8]
+1015f380: f9402c13     	ldr	x19, [x0, #0x58]
+1015f384: 39014401     	strb	w1, [x0, #0x51]
+1015f388: b50000b3     	cbnz	x19, 0x1015f39c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbb60>
+1015f38c: 52981bc9     	mov	w9, #0xc0de             // =49374
+1015f390: aa1f03e8     	mov	x8, xzr
+1015f394: 72bbd5a9     	movk	w9, #0xdead, lsl #16
+    --- slot 3 (0x1015f354) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f354: 39014001     	strb	w1, [x0, #0x50]
+1015f358: d65f03c0     	ret
+1015f35c: 39414400     	ldrb	w0, [x0, #0x51]
+1015f360: d65f03c0     	ret
+1015f364: d100c3ff     	sub	sp, sp, #0x30
+1015f368: a9017bfd     	stp	x29, x30, [sp, #0x10]
+1015f36c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+1015f370: 910043fd     	add	x29, sp, #0x10
+1015f374: d53bd054     	mrs	x20, TPIDR_EL0
+1015f378: f9401688     	ldr	x8, [x20, #0x28]
+1015f37c: f90007e8     	str	x8, [sp, #0x8]
+1015f380: f9402c13     	ldr	x19, [x0, #0x58]
+1015f384: 39014401     	strb	w1, [x0, #0x51]
+1015f388: b50000b3     	cbnz	x19, 0x1015f39c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbb60>
+1015f38c: 52981bc9     	mov	w9, #0xc0de             // =49374
+1015f390: aa1f03e8     	mov	x8, xzr
+1015f394: 72bbd5a9     	movk	w9, #0xdead, lsl #16
+1015f398: b9000109     	str	w9, [x8]
+1015f39c: f9400008     	ldr	x8, [x0]
+    --- slot 4 (0x1015f35c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f35c: 39414400     	ldrb	w0, [x0, #0x51]
+1015f360: d65f03c0     	ret
+1015f364: d100c3ff     	sub	sp, sp, #0x30
+1015f368: a9017bfd     	stp	x29, x30, [sp, #0x10]
+1015f36c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+1015f370: 910043fd     	add	x29, sp, #0x10
+1015f374: d53bd054     	mrs	x20, TPIDR_EL0
+1015f378: f9401688     	ldr	x8, [x20, #0x28]
+1015f37c: f90007e8     	str	x8, [sp, #0x8]
+1015f380: f9402c13     	ldr	x19, [x0, #0x58]
+1015f384: 39014401     	strb	w1, [x0, #0x51]
+1015f388: b50000b3     	cbnz	x19, 0x1015f39c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbb60>
+1015f38c: 52981bc9     	mov	w9, #0xc0de             // =49374
+1015f390: aa1f03e8     	mov	x8, xzr
+1015f394: 72bbd5a9     	movk	w9, #0xdead, lsl #16
+1015f398: b9000109     	str	w9, [x8]
+1015f39c: f9400008     	ldr	x8, [x0]
+1015f3a0: f9401108     	ldr	x8, [x8, #0x20]
+1015f3a4: d63f0100     	blr	x8
+    --- slot 5 (0x1015f364) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f364: d100c3ff     	sub	sp, sp, #0x30
+1015f368: a9017bfd     	stp	x29, x30, [sp, #0x10]
+1015f36c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+1015f370: 910043fd     	add	x29, sp, #0x10
+1015f374: d53bd054     	mrs	x20, TPIDR_EL0
+1015f378: f9401688     	ldr	x8, [x20, #0x28]
+1015f37c: f90007e8     	str	x8, [sp, #0x8]
+1015f380: f9402c13     	ldr	x19, [x0, #0x58]
+1015f384: 39014401     	strb	w1, [x0, #0x51]
+1015f388: b50000b3     	cbnz	x19, 0x1015f39c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbb60>
+1015f38c: 52981bc9     	mov	w9, #0xc0de             // =49374
+1015f390: aa1f03e8     	mov	x8, xzr
+1015f394: 72bbd5a9     	movk	w9, #0xdead, lsl #16
+1015f398: b9000109     	str	w9, [x8]
+1015f39c: f9400008     	ldr	x8, [x0]
+1015f3a0: f9401108     	ldr	x8, [x8, #0x20]
+1015f3a4: d63f0100     	blr	x8
+1015f3a8: 390013e0     	strb	w0, [sp, #0x4]
+1015f3ac: 910013e1     	add	x1, sp, #0x4
+    --- slot 6 (0x1015f3dc) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f3dc: d10283ff     	sub	sp, sp, #0xa0
+1015f3e0: a9067bfd     	stp	x29, x30, [sp, #0x60]
+1015f3e4: f9003bf7     	str	x23, [sp, #0x70]
+1015f3e8: a90857f6     	stp	x22, x21, [sp, #0x80]
+1015f3ec: a9094ff4     	stp	x20, x19, [sp, #0x90]
+1015f3f0: 910183fd     	add	x29, sp, #0x60
+1015f3f4: d53bd056     	mrs	x22, TPIDR_EL0
+1015f3f8: aa0103f4     	mov	x20, x1
+1015f3fc: aa0003f5     	mov	x21, x0
+1015f400: f94016c9     	ldr	x9, [x22, #0x28]
+1015f404: aa0803f3     	mov	x19, x8
+1015f408: f81f83a9     	stur	x9, [x29, #-0x8]
+1015f40c: f9400009     	ldr	x9, [x0]
+1015f410: f9401129     	ldr	x9, [x9, #0x20]
+1015f414: d63f0120     	blr	x9
+1015f418: f9401288     	ldr	x8, [x20, #0x20]
+1015f41c: 390043e0     	strb	w0, [sp, #0x10]
+1015f420: b40008a8     	cbz	x8, 0x1015f534 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbcf8>
+1015f424: f9400109     	ldr	x9, [x8]
+    --- slot 7 (0x1015f93c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f93c: d10243ff     	sub	sp, sp, #0x90
+1015f940: a9047bfd     	stp	x29, x30, [sp, #0x40]
+1015f944: f9002bf9     	str	x25, [sp, #0x50]
+1015f948: a9065ff8     	stp	x24, x23, [sp, #0x60]
+1015f94c: a90757f6     	stp	x22, x21, [sp, #0x70]
+1015f950: a9084ff4     	stp	x20, x19, [sp, #0x80]
+1015f954: 910103fd     	add	x29, sp, #0x40
+1015f958: d53bd056     	mrs	x22, TPIDR_EL0
+1015f95c: f94016c8     	ldr	x8, [x22, #0x28]
+1015f960: f81f83a8     	stur	x8, [x29, #-0x8]
+1015f964: f9406017     	ldr	x23, [x0, #0xc0]
+1015f968: b40005d7     	cbz	x23, 0x1015fa20 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bc1e4>
+1015f96c: 9001ded8     	adrp	x24, 0x13d37000 <_ZTINSt6__ndk110__function6__baseIFvNS_6vectorIhNS_9allocatorIhEEEEmmiNS_8functionIFvmbEEEEEE+0x18508>
+1015f970: 911e2318     	add	x24, x24, #0x788
+1015f974: 910003f9     	mov	x25, sp
+1015f978: 14000008     	b	0x1015f998 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bc15c>
+1015f97c: 910003e0     	mov	x0, sp
+1015f980: 52800408     	mov	w8, #0x20               // =32
+1015f984: f9400009     	ldr	x9, [x0]
+    --- slot 8 (0x10168de4) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+10168de4: d101c3ff     	sub	sp, sp, #0x70
+10168de8: a9037bfd     	stp	x29, x30, [sp, #0x30]
+10168dec: a9045ff8     	stp	x24, x23, [sp, #0x40]
+10168df0: a90557f6     	stp	x22, x21, [sp, #0x50]
+10168df4: a9064ff4     	stp	x20, x19, [sp, #0x60]
+10168df8: 9100c3fd     	add	x29, sp, #0x30
+10168dfc: d53bd057     	mrs	x23, TPIDR_EL0
+10168e00: aa0803f3     	mov	x19, x8
+10168e04: aa0003f4     	mov	x20, x0
+10168e08: f94016e8     	ldr	x8, [x23, #0x28]
+10168e0c: f81f83a8     	stur	x8, [x29, #-0x8]
+10168e10: 528003e8     	mov	w8, #0x1f               // =31
+10168e14: 381ec3a8     	sturb	w8, [x29, #-0x14]
+10168e18: d10053a8     	sub	x8, x29, #0x14
+10168e1c: a9007e7f     	stp	xzr, xzr, [x19]
+10168e20: f9000a7f     	str	xzr, [x19, #0x10]
+10168e24: f81f03a8     	stur	x8, [x29, #-0x10]
+10168e28: b0020380     	adrp	x0, 0x141d9000 <_ZN4Json5Value4nullE+0x15cc60>
+10168e2c: 912ca000     	add	x0, x0, #0xb28
+    --- slot 9 (0x101690a8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+101690a8: d101c3ff     	sub	sp, sp, #0x70
+101690ac: a9037bfd     	stp	x29, x30, [sp, #0x30]
+101690b0: f90023f7     	str	x23, [sp, #0x40]
+101690b4: a90557f6     	stp	x22, x21, [sp, #0x50]
+101690b8: a9064ff4     	stp	x20, x19, [sp, #0x60]
+101690bc: 9100c3fd     	add	x29, sp, #0x30
+101690c0: d53bd057     	mrs	x23, TPIDR_EL0
+101690c4: aa0203f3     	mov	x19, x2
+101690c8: aa0003f4     	mov	x20, x0
+101690cc: f94016e8     	ldr	x8, [x23, #0x28]
+101690d0: 7100083f     	cmp	w1, #0x2
+101690d4: f81f83a8     	stur	x8, [x29, #-0x8]
+101690d8: 54001140     	b.eq	0x10169300 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5ac4>
+101690dc: 7100043f     	cmp	w1, #0x1
+101690e0: 540008a0     	b.eq	0x101691f4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c59b8>
+101690e4: 35001a81     	cbnz	w1, 0x10169434 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5bf8>
+101690e8: 528003e8     	mov	w8, #0x1f               // =31
+101690ec: d10053a9     	sub	x9, x29, #0x14
+101690f0: 90020380     	adrp	x0, 0x141d9000 <_ZN4Json5Value4nullE+0x15cc60>
+    --- slot 10 (0x10169498) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+10169498: d10183ff     	sub	sp, sp, #0x60
+1016949c: a9037bfd     	stp	x29, x30, [sp, #0x30]
+101694a0: f90023f5     	str	x21, [sp, #0x40]
+101694a4: a9054ff4     	stp	x20, x19, [sp, #0x50]
+101694a8: 9100c3fd     	add	x29, sp, #0x30
+101694ac: d53bd055     	mrs	x21, TPIDR_EL0
+101694b0: aa0003f3     	mov	x19, x0
+101694b4: f94016a8     	ldr	x8, [x21, #0x28]
+101694b8: 7100083f     	cmp	w1, #0x2
+101694bc: f81f83a8     	stur	x8, [x29, #-0x8]
+101694c0: 54000780     	b.eq	0x101695b0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5d74>
+101694c4: 7100043f     	cmp	w1, #0x1
+101694c8: 540003c0     	b.eq	0x10169540 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5d04>
+101694cc: 35000c81     	cbnz	w1, 0x1016965c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5e20>
+101694d0: 528003e8     	mov	w8, #0x1f               // =31
+101694d4: d10053a9     	sub	x9, x29, #0x14
+101694d8: 90020380     	adrp	x0, 0x141d9000 <_ZN4Json5Value4nullE+0x15cc60>
+101694dc: 912ca000     	add	x0, x0, #0xb28
+101694e0: d0f94542     	adrp	x2, 0x2a13000 <_ZTSNSt6__ndk110__function6__baseIFvNS_8functionIFvvEEEEEE+0x167db>
+    --- slot 11 (0x10166710) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+10166710: d65f03c0     	ret
+10166714: d10543ff     	sub	sp, sp, #0x150
+10166718: a90f7bfd     	stp	x29, x30, [sp, #0xf0]
+1016671c: a9106ffc     	stp	x28, x27, [sp, #0x100]
+10166720: a91167fa     	stp	x26, x25, [sp, #0x110]
+10166724: a9125ff8     	stp	x24, x23, [sp, #0x120]
+10166728: a91357f6     	stp	x22, x21, [sp, #0x130]
+1016672c: a9144ff4     	stp	x20, x19, [sp, #0x140]
+10166730: 9103c3fd     	add	x29, sp, #0xf0
+10166734: d53bd05c     	mrs	x28, TPIDR_EL0
+10166738: aa0003f3     	mov	x19, x0
+1016673c: f9401788     	ldr	x8, [x28, #0x28]
+10166740: f81f03a8     	stur	x8, [x29, #-0x10]
+10166744: f9400008     	ldr	x8, [x0]
+10166748: f9405908     	ldr	x8, [x8, #0xb0]
+1016674c: 12b01009     	mov	w9, #0x7f7fffff         // =2139095039
+10166750: 1e270120     	fmov	s0, w9
+10166754: d63f0100     	blr	x8
+10166758: 36001720     	tbz	w0, #0x0, 0x10166a3c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c3200>
+    --- slot 12 (0x1015fbf4) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015fbf4: d65f03c0     	ret
+1015fbf8: aa1f03e0     	mov	x0, xzr
+1015fbfc: d65f03c0     	ret
+1015fc00: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+1015fc04: a9015ff8     	stp	x24, x23, [sp, #0x10]
+1015fc08: a90257f6     	stp	x22, x21, [sp, #0x20]
+1015fc0c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+1015fc10: 910003fd     	mov	x29, sp
+1015fc14: aa0703f4     	mov	x20, x7
+1015fc18: aa0603f5     	mov	x21, x6
+1015fc1c: 2a0503f6     	mov	w22, w5
+1015fc20: 2a0403f7     	mov	w23, w4
+1015fc24: 2a0303f8     	mov	w24, w3
+1015fc28: aa0003f3     	mov	x19, x0
+1015fc2c: 97fff8eb     	bl	0x1015dfd8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41ba79c>
+1015fc30: d001dea8     	adrp	x8, 0x13d35000 <_ZTINSt6__ndk110__function6__baseIFvNS_6vectorIhNS_9allocatorIhEEEEmmiNS_8functionIFvmbEEEEEE+0x16508>
+1015fc34: 913b2108     	add	x8, x8, #0xec8
+1015fc38: f9000268     	str	x8, [x19]
+1015fc3c: b9400aa8     	ldr	w8, [x21, #0x8]
+    --- slot 13 (0x1015fbf8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015fbf8: aa1f03e0     	mov	x0, xzr
+1015fbfc: d65f03c0     	ret
+1015fc00: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+1015fc04: a9015ff8     	stp	x24, x23, [sp, #0x10]
+1015fc08: a90257f6     	stp	x22, x21, [sp, #0x20]
+1015fc0c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+1015fc10: 910003fd     	mov	x29, sp
+1015fc14: aa0703f4     	mov	x20, x7
+1015fc18: aa0603f5     	mov	x21, x6
+1015fc1c: 2a0503f6     	mov	w22, w5
+1015fc20: 2a0403f7     	mov	w23, w4
+1015fc24: 2a0303f8     	mov	w24, w3
+1015fc28: aa0003f3     	mov	x19, x0
+1015fc2c: 97fff8eb     	bl	0x1015dfd8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41ba79c>
+1015fc30: d001dea8     	adrp	x8, 0x13d35000 <_ZTINSt6__ndk110__function6__baseIFvNS_6vectorIhNS_9allocatorIhEEEEmmiNS_8functionIFvmbEEEEEE+0x16508>
+1015fc34: 913b2108     	add	x8, x8, #0xec8
+1015fc38: f9000268     	str	x8, [x19]
+1015fc3c: b9400aa8     	ldr	w8, [x21, #0x8]
+1015fc40: f94002a9     	ldr	x9, [x21]
+    --- slot 14 (0x1015eda4) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015eda4: d10283ff     	sub	sp, sp, #0xa0
+1015eda8: a9067bfd     	stp	x29, x30, [sp, #0x60]
+1015edac: a9075ff8     	stp	x24, x23, [sp, #0x70]
+1015edb0: a90857f6     	stp	x22, x21, [sp, #0x80]
+1015edb4: a9094ff4     	stp	x20, x19, [sp, #0x90]
+1015edb8: 910183fd     	add	x29, sp, #0x60
+1015edbc: d53bd058     	mrs	x24, TPIDR_EL0
+1015edc0: aa0303f3     	mov	x19, x3
+1015edc4: aa0203f6     	mov	x22, x2
+1015edc8: f9401708     	ldr	x8, [x24, #0x28]
+1015edcc: 2a0103f4     	mov	w20, w1
+1015edd0: aa0003f5     	mov	x21, x0
+1015edd4: f81f83a8     	stur	x8, [x29, #-0x8]
+1015edd8: a93effbf     	stp	xzr, xzr, [x29, #-0x18]
+1015eddc: 9100c3e8     	add	x8, sp, #0x30
+1015ede0: aa0203e0     	mov	x0, x2
+1015ede4: 94007c55     	bl	0x1017df38 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41da6fc>
+1015ede8: 9102c2a0     	add	x0, x21, #0xb0
+1015edec: 9100c3e1     	add	x1, sp, #0x30
+    --- slot 15 (0x1015f270) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f270: d10143ff     	sub	sp, sp, #0x50
+1015f274: a9027bfd     	stp	x29, x30, [sp, #0x20]
+1015f278: f9001bf5     	str	x21, [sp, #0x30]
+1015f27c: a9044ff4     	stp	x20, x19, [sp, #0x40]
+1015f280: 910083fd     	add	x29, sp, #0x20
+1015f284: d53bd055     	mrs	x21, TPIDR_EL0
+1015f288: aa0003f4     	mov	x20, x0
+1015f28c: aa0203e0     	mov	x0, x2
+1015f290: f94016a8     	ldr	x8, [x21, #0x28]
+1015f294: 2a0103f3     	mov	w19, w1
+1015f298: f81f83a8     	stur	x8, [x29, #-0x8]
+1015f29c: 910003e8     	mov	x8, sp
+1015f2a0: 94007b26     	bl	0x1017df38 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41da6fc>
+1015f2a4: 9102c280     	add	x0, x20, #0xb0
+1015f2a8: 910003e1     	mov	x1, sp
+1015f2ac: 96240989     	bl	0x8a618d0 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus+0x1abb18>
+1015f2b0: 394003e8     	ldrb	w8, [sp]
+1015f2b4: aa0003f4     	mov	x20, x0
+1015f2b8: 36000068     	tbz	w8, #0x0, 0x1015f2c4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bba88>
+    --- slot 16 (0x101697e0) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+101697e0: d65f03c0     	ret
+101697e4: d10203ff     	sub	sp, sp, #0x80
+101697e8: a9027bfd     	stp	x29, x30, [sp, #0x20]
+101697ec: f9001bfb     	str	x27, [sp, #0x30]
+101697f0: a90467fa     	stp	x26, x25, [sp, #0x40]
+101697f4: a9055ff8     	stp	x24, x23, [sp, #0x50]
+101697f8: a90657f6     	stp	x22, x21, [sp, #0x60]
+101697fc: a9074ff4     	stp	x20, x19, [sp, #0x70]
+10169800: 910083fd     	add	x29, sp, #0x20
+10169804: d53bd05a     	mrs	x26, TPIDR_EL0
+10169808: aa0003f4     	mov	x20, x0
+1016980c: 6f00e400     	movi	v0.2d, #0000000000000000
+10169810: f9401748     	ldr	x8, [x26, #0x28]
+10169814: aa0103f7     	mov	x23, x1
+10169818: aa0003f3     	mov	x19, x0
+1016981c: aa0003f5     	mov	x21, x0
+10169820: aa0003f6     	mov	x22, x0
+10169824: aa0003f8     	mov	x24, x0
+10169828: f81f83a8     	stur	x8, [x29, #-0x8]
+    --- slot 17 (0x90ce138) ---
+00000000088b5db8 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus>:
+ 90ce138: 2a1f03e0     	mov	w0, wzr
+ 90ce13c: d65f03c0     	ret
+ 90ce140: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 90ce144: f9000bf3     	str	x19, [sp, #0x10]
+ 90ce148: 910003fd     	mov	x29, sp
+ 90ce14c: aa0003f3     	mov	x19, x0
+ 90ce150: 95c240bb     	bl	0x1015e43c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bac00>
+ 90ce154: aa1303e0     	mov	x0, x19
+ 90ce158: f9400bf3     	ldr	x19, [sp, #0x10]
+ 90ce15c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ 90ce160: 155cd7be     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ 90ce164: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ 90ce168: f9000bf3     	str	x19, [sp, #0x10]
+ 90ce16c: 910003fd     	mov	x29, sp
+ 90ce170: aa0003f3     	mov	x19, x0
+ 90ce174: 95db8d61     	bl	0x107b16f8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x480debc>
+ 90ce178: aa1303e0     	mov	x0, x19
+ 90ce17c: f9400bf3     	ldr	x19, [sp, #0x10]
+ 90ce180: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+    --- slot 18 (0x1015f790) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f790: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+1015f794: a9014ff4     	stp	x20, x19, [sp, #0x10]
+1015f798: 910003fd     	mov	x29, sp
+1015f79c: aa0003f4     	mov	x20, x0
+1015f7a0: f9401800     	ldr	x0, [x0, #0x30]
+1015f7a4: 2a0103f3     	mov	w19, w1
+1015f7a8: 940210d4     	bl	0x101e3af8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x42402bc>
+1015f7ac: 52800161     	mov	w1, #0xb                // =11
+1015f7b0: 94021ffa     	bl	0x101e7798 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4243f5c>
+1015f7b4: 37f80133     	tbnz	w19, #0x1f, 0x1015f7d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbf9c>
+1015f7b8: 37000100     	tbnz	w0, #0x0, 0x1015f7d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bbf9c>
+1015f7bc: f9401a80     	ldr	x0, [x20, #0x30]
+1015f7c0: 4b1303e1     	neg	w1, w19
+1015f7c4: f9400008     	ldr	x8, [x0]
+1015f7c8: f9436502     	ldr	x2, [x8, #0x6c8]
+1015f7cc: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+1015f7d0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+1015f7d4: d61f0040     	br	x2
+1015f7d8: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+    --- slot 19 (0x1015f7ec) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f7ec: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f7f0: 910003fd     	mov	x29, sp
+1015f7f4: f9401800     	ldr	x0, [x0, #0x30]
+1015f7f8: 940210c0     	bl	0x101e3af8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x42402bc>
+1015f7fc: 52800161     	mov	w1, #0xb                // =11
+1015f800: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f804: 14021fe5     	b	0x101e7798 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4243f5c>
+1015f808: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f80c: 910003fd     	mov	x29, sp
+1015f810: f9401800     	ldr	x0, [x0, #0x30]
+1015f814: 97f08c83     	bl	0xfd82a20 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3ddf1e4>
+1015f818: f9400008     	ldr	x8, [x0]
+1015f81c: f944f901     	ldr	x1, [x8, #0x9f0]
+1015f820: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f824: d61f0020     	br	x1
+1015f828: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f82c: 910003fd     	mov	x29, sp
+1015f830: f9401800     	ldr	x0, [x0, #0x30]
+1015f834: 94027097     	bl	0x101fba90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4258254>
+    --- slot 20 (0x1015f808) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f808: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f80c: 910003fd     	mov	x29, sp
+1015f810: f9401800     	ldr	x0, [x0, #0x30]
+1015f814: 97f08c83     	bl	0xfd82a20 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3ddf1e4>
+1015f818: f9400008     	ldr	x8, [x0]
+1015f81c: f944f901     	ldr	x1, [x8, #0x9f0]
+1015f820: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f824: d61f0020     	br	x1
+1015f828: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f82c: 910003fd     	mov	x29, sp
+1015f830: f9401800     	ldr	x0, [x0, #0x30]
+1015f834: 94027097     	bl	0x101fba90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4258254>
+1015f838: b40000a0     	cbz	x0, 0x1015f84c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bc010>
+1015f83c: f9400008     	ldr	x8, [x0]
+1015f840: f9400901     	ldr	x1, [x8, #0x10]
+1015f844: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f848: d61f0020     	br	x1
+1015f84c: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f850: d65f03c0     	ret
+    --- slot 21 (0x1015f828) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+1015f828: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+1015f82c: 910003fd     	mov	x29, sp
+1015f830: f9401800     	ldr	x0, [x0, #0x30]
+1015f834: 94027097     	bl	0x101fba90 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4258254>
+1015f838: b40000a0     	cbz	x0, 0x1015f84c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41bc010>
+1015f83c: f9400008     	ldr	x8, [x0]
+1015f840: f9400901     	ldr	x1, [x8, #0x10]
+1015f844: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f848: d61f0020     	br	x1
+1015f84c: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+1015f850: d65f03c0     	ret
+1015f854: d10183ff     	sub	sp, sp, #0x60
+1015f858: a9047bfd     	stp	x29, x30, [sp, #0x40]
+1015f85c: a9054ff4     	stp	x20, x19, [sp, #0x50]
+1015f860: 910103fd     	add	x29, sp, #0x40
+1015f864: d53bd054     	mrs	x20, TPIDR_EL0
+1015f868: d0f935a9     	adrp	x9, 0x2815000 <__emutls_t._ZN6cohtml13tlViewContextE+0x3b50>
+1015f86c: 910003f3     	mov	x19, sp
+1015f870: f9401688     	ldr	x8, [x20, #0x28]
+    --- slot 22 (0x101696b8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+101696b8: fc1d0fe8     	str	d8, [sp, #-0x30]!
+101696bc: a900fbfd     	stp	x29, x30, [sp, #0x8]
+101696c0: f9000ff5     	str	x21, [sp, #0x18]
+101696c4: a9024ff4     	stp	x20, x19, [sp, #0x20]
+101696c8: 910023fd     	add	x29, sp, #0x8
+101696cc: 1e204008     	fmov	s8, s0
+101696d0: aa0003f3     	mov	x19, x0
+101696d4: 91030014     	add	x20, x0, #0xc0
+101696d8: f9400294     	ldr	x20, [x20]
+101696dc: b40000f4     	cbz	x20, 0x101696f8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5ebc>
+101696e0: f9401680     	ldr	x0, [x20, #0x28]
+101696e4: f9400008     	ldr	x8, [x0]
+101696e8: f9403d08     	ldr	x8, [x8, #0x78]
+101696ec: d63f0100     	blr	x8
+101696f0: 3707ff40     	tbnz	w0, #0x0, 0x101696d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5e9c>
+101696f4: 14000035     	b	0x101697c8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c5f8c>
+101696f8: f9401a60     	ldr	x0, [x19, #0x30]
+101696fc: 97f06736     	bl	0xfd833d4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3ddfb98>
+10169700: f9400008     	ldr	x8, [x0]
+    --- slot 23 (0x101684a8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+101684a8: d10443ff     	sub	sp, sp, #0x110
+101684ac: a90b7bfd     	stp	x29, x30, [sp, #0xb0]
+101684b0: a90c6ffc     	stp	x28, x27, [sp, #0xc0]
+101684b4: a90d67fa     	stp	x26, x25, [sp, #0xd0]
+101684b8: a90e5ff8     	stp	x24, x23, [sp, #0xe0]
+101684bc: a90f57f6     	stp	x22, x21, [sp, #0xf0]
+101684c0: a9104ff4     	stp	x20, x19, [sp, #0x100]
+101684c4: 9102c3fd     	add	x29, sp, #0xb0
+101684c8: d53bd059     	mrs	x25, TPIDR_EL0
+101684cc: 528001e1     	mov	w1, #0xf                // =15
+101684d0: aa0003f4     	mov	x20, x0
+101684d4: f9401729     	ldr	x9, [x25, #0x28]
+101684d8: aa0803f3     	mov	x19, x8
+101684dc: f81f83a9     	stur	x9, [x29, #-0x8]
+101684e0: f9400009     	ldr	x9, [x0]
+101684e4: f9401529     	ldr	x9, [x9, #0x28]
+101684e8: d63f0120     	blr	x9
+101684ec: f9401a97     	ldr	x23, [x20, #0x30]
+101684f0: 52802400     	mov	w0, #0x120              // =288
+    --- slot 24 (0x10166e20) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+10166e20: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+10166e24: a9014ff4     	stp	x20, x19, [sp, #0x10]
+10166e28: 910003fd     	mov	x29, sp
+10166e2c: aa0003f3     	mov	x19, x0
+10166e30: f9401800     	ldr	x0, [x0, #0x30]
+10166e34: 97f09b9c     	bl	0xfd8dca4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3dea468>
+10166e38: f9400008     	ldr	x8, [x0]
+10166e3c: f9403908     	ldr	x8, [x8, #0x70]
+10166e40: d63f0100     	blr	x8
+10166e44: 9104c261     	add	x1, x19, #0x130
+10166e48: 94082c5d     	bl	0x10371fbc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x43ce780>
+10166e4c: b40002c0     	cbz	x0, 0x10166ea4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c3668>
+10166e50: 39452261     	ldrb	w1, [x19, #0x148]
+10166e54: aa0003f4     	mov	x20, x0
+10166e58: 94382bf1     	bl	0x10f71e1c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4fce5e0>
+10166e5c: 36000240     	tbz	w0, #0x0, 0x10166ea4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x41c3668>
+10166e60: f9400288     	ldr	x8, [x20]
+10166e64: aa1403e0     	mov	x0, x20
+10166e68: f9406d08     	ldr	x8, [x8, #0xd8]
+========================================================================
+RTTI TARGET: 17UpdateTradePacket
+  _ZTS @ 0x30a625a
+  _ZTI matches: ['0x13b73d70']
+  VTable @ 0x13b73ab8 (offset_to_top=0)
+    [  0] 0xd616b80  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 E8 2A 03 B0
+    [  1] 0xd616bc4  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 E8 2A 03 B0
+    [  2] 0xd60d408  00 0A 80 52 C0 03 5F D6 E0 72 FA D0 00 44 3C 91
+    [  3] 0xd60d410  E0 72 FA D0 00 44 3C 91 21 02 80 52 C0 03 5F D6
+    [  4] 0xd60df7c  1F C6 D8 17 FF 43 04 D1 FD 7B 0D A9 FC 5F 0E A9
+    [  5] 0xcc3f800  FF 03 03 D1 FD 7B 08 A9 F7 4B 00 F9 F6 57 0A A9
+    [  6] 0xd60d430  FF 83 01 D1 FD 7B 02 A9 F8 5F 03 A9 F6 57 04 A9
+    [  7] 0xd60d644  08 00 40 F9 E3 03 1F AA 04 19 40 F9 80 00 1F D6
+    [  8] 0xd60dbd8  FF 03 04 D1 FD 7B 0D A9 F6 57 0E A9 F4 4F 0F A9
+    [  9] 0xd60d654  FF 83 05 D1 FD 7B 12 A9 FC 5F 13 A9 F6 57 14 A9
+    [ 10] 0xcc3fc50  FF 83 06 D1 FD 7B 16 A9 FC 5F 17 A9 F6 57 18 A9
+    [ 11] 0xd60df6c  E0 03 1F 2A C0 03 5F D6 20 00 80 52 C0 03 5F D6
+    [ 12] 0xd60df74  20 00 80 52 C0 03 5F D6 1F C6 D8 17 FF 43 04 D1
+    [ 13] 0xd60d420  00 90 40 B9 C0 03 5F D6 01 90 00 B9 C0 03 5F D6
+    [ 14] 0xd60d428  01 90 00 B9 C0 03 5F D6 FF 83 01 D1 FD 7B 02 A9
+    [ 15] 0xd60f6d8  FD 7B BA A9 FC 0B 00 F9 FA 67 02 A9 F8 5F 03 A9
+    [ 16] 0xd60e214  FD 7B BA A9 FC 6F 01 A9 FA 67 02 A9 F8 5F 03 A9
+    [ 17] 0xd60df80  FF 43 04 D1 FD 7B 0D A9 FC 5F 0E A9 F6 57 0F A9
+    [end at slot 18: 0x0]
+    --- slot 0 (0xd616b80) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d616b80: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ d616b84: f9000bf3     	str	x19, [sp, #0x10]
+ d616b88: 910003fd     	mov	x29, sp
+ d616b8c: b0032ae8     	adrp	x8, 0x13b73000 <_ZTINSt6__ndk110__function6__baseIFNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEEE+0x20698>
+ d616b90: 912ae108     	add	x8, x8, #0xab8
+ d616b94: aa0003f3     	mov	x19, x0
+ d616b98: f8068408     	str	x8, [x0], #0x68
+ d616b9c: 951625f3     	bl	0x11ba0368 <Java_com_mojang_minecraftpe_MainActivity_nativeSetHeadphonesConnected+0x17a824>
+ d616ba0: 3940e268     	ldrb	w8, [x19, #0x38]
+ d616ba4: 37000088     	tbnz	w8, #0x0, 0xd616bb4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x1673378>
+ d616ba8: f9400bf3     	ldr	x19, [sp, #0x10]
+ d616bac: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ d616bb0: d65f03c0     	ret
+ d616bb4: f9402660     	ldr	x0, [x19, #0x48]
+ d616bb8: f9400bf3     	ldr	x19, [sp, #0x10]
+ d616bbc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ d616bc0: 157ef5d8     	b	0x135d4320 <_ZdlPv@plt>
+ d616bc4: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ d616bc8: f9000bf3     	str	x19, [sp, #0x10]
+    --- slot 1 (0xd616bc4) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d616bc4: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ d616bc8: f9000bf3     	str	x19, [sp, #0x10]
+ d616bcc: 910003fd     	mov	x29, sp
+ d616bd0: b0032ae8     	adrp	x8, 0x13b73000 <_ZTINSt6__ndk110__function6__baseIFNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEEE+0x20698>
+ d616bd4: 912ae108     	add	x8, x8, #0xab8
+ d616bd8: aa0003f3     	mov	x19, x0
+ d616bdc: f8068408     	str	x8, [x0], #0x68
+ d616be0: 951625e2     	bl	0x11ba0368 <Java_com_mojang_minecraftpe_MainActivity_nativeSetHeadphonesConnected+0x17a824>
+ d616be4: 3940e268     	ldrb	w8, [x19, #0x38]
+ d616be8: 36000068     	tbz	w8, #0x0, 0xd616bf4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x16733b8>
+ d616bec: f9402660     	ldr	x0, [x19, #0x48]
+ d616bf0: 957ef5cc     	bl	0x135d4320 <_ZdlPv@plt>
+ d616bf4: aa1303e0     	mov	x0, x19
+ d616bf8: f9400bf3     	ldr	x19, [sp, #0x10]
+ d616bfc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ d616c00: 157ef5c8     	b	0x135d4320 <_ZdlPv@plt>
+ d616c04: d10103ff     	sub	sp, sp, #0x40
+ d616c08: a9017bfd     	stp	x29, x30, [sp, #0x10]
+ d616c0c: a90257f6     	stp	x22, x21, [sp, #0x20]
+    --- slot 2 (0xd60d408) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d408: 52800a00     	mov	w0, #0x50               // =80
+ d60d40c: d65f03c0     	ret
+ d60d410: d0fa72e0     	adrp	x0, 0x246b000
+ d60d414: 913c4400     	add	x0, x0, #0xf11
+ d60d418: 52800221     	mov	w1, #0x11               // =17
+ d60d41c: d65f03c0     	ret
+ d60d420: b9409000     	ldr	w0, [x0, #0x90]
+ d60d424: d65f03c0     	ret
+ d60d428: b9009001     	str	w1, [x0, #0x90]
+ d60d42c: d65f03c0     	ret
+ d60d430: d10183ff     	sub	sp, sp, #0x60
+ d60d434: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ d60d438: a9035ff8     	stp	x24, x23, [sp, #0x30]
+ d60d43c: a90457f6     	stp	x22, x21, [sp, #0x40]
+ d60d440: a9054ff4     	stp	x20, x19, [sp, #0x50]
+ d60d444: 910083fd     	add	x29, sp, #0x20
+ d60d448: d53bd058     	mrs	x24, TPIDR_EL0
+ d60d44c: aa0303f7     	mov	x23, x3
+ d60d450: aa0203f5     	mov	x21, x2
+    --- slot 3 (0xd60d410) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d410: d0fa72e0     	adrp	x0, 0x246b000
+ d60d414: 913c4400     	add	x0, x0, #0xf11
+ d60d418: 52800221     	mov	w1, #0x11               // =17
+ d60d41c: d65f03c0     	ret
+ d60d420: b9409000     	ldr	w0, [x0, #0x90]
+ d60d424: d65f03c0     	ret
+ d60d428: b9009001     	str	w1, [x0, #0x90]
+ d60d42c: d65f03c0     	ret
+ d60d430: d10183ff     	sub	sp, sp, #0x60
+ d60d434: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ d60d438: a9035ff8     	stp	x24, x23, [sp, #0x30]
+ d60d43c: a90457f6     	stp	x22, x21, [sp, #0x40]
+ d60d440: a9054ff4     	stp	x20, x19, [sp, #0x50]
+ d60d444: 910083fd     	add	x29, sp, #0x20
+ d60d448: d53bd058     	mrs	x24, TPIDR_EL0
+ d60d44c: aa0303f7     	mov	x23, x3
+ d60d450: aa0203f5     	mov	x21, x2
+ d60d454: f9401708     	ldr	x8, [x24, #0x28]
+ d60d458: aa0003f4     	mov	x20, x0
+    --- slot 4 (0xd60df7c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60df7c: 17d8c61f     	b	0xcc3f7f8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0xc9bfbc>
+ d60df80: d10443ff     	sub	sp, sp, #0x110
+ d60df84: a90d7bfd     	stp	x29, x30, [sp, #0xd0]
+ d60df88: a90e5ffc     	stp	x28, x23, [sp, #0xe0]
+ d60df8c: a90f57f6     	stp	x22, x21, [sp, #0xf0]
+ d60df90: a9104ff4     	stp	x20, x19, [sp, #0x100]
+ d60df94: 910343fd     	add	x29, sp, #0xd0
+ d60df98: d53bd056     	mrs	x22, TPIDR_EL0
+ d60df9c: 6f00e400     	movi	v0.2d, #0000000000000000
+ d60dfa0: aa0803f5     	mov	x21, x8
+ d60dfa4: f94016c8     	ldr	x8, [x22, #0x28]
+ d60dfa8: aa0103f3     	mov	x19, x1
+ d60dfac: aa0003f4     	mov	x20, x0
+ d60dfb0: 910043f7     	add	x23, sp, #0x10
+ d60dfb4: f81f83a8     	stur	x8, [x29, #-0x8]
+ d60dfb8: 52a7ec08     	mov	w8, #0x3f600000         // =1063256064
+ d60dfbc: ad0103e0     	stp	q0, q0, [sp, #0x20]
+ d60dfc0: ad0203e0     	stp	q0, q0, [sp, #0x40]
+ d60dfc4: ad0303e0     	stp	q0, q0, [sp, #0x60]
+    --- slot 5 (0xcc3f800) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ cc3f800: d10303ff     	sub	sp, sp, #0xc0
+ cc3f804: a9087bfd     	stp	x29, x30, [sp, #0x80]
+ cc3f808: f9004bf7     	str	x23, [sp, #0x90]
+ cc3f80c: a90a57f6     	stp	x22, x21, [sp, #0xa0]
+ cc3f810: a90b4ff4     	stp	x20, x19, [sp, #0xb0]
+ cc3f814: 910203fd     	add	x29, sp, #0x80
+ cc3f818: d53bd057     	mrs	x23, TPIDR_EL0
+ cc3f81c: aa0803f3     	mov	x19, x8
+ cc3f820: 2a0203f5     	mov	w21, w2
+ cc3f824: f94016e8     	ldr	x8, [x23, #0x28]
+ cc3f828: aa0103f6     	mov	x22, x1
+ cc3f82c: aa0003f4     	mov	x20, x0
+ cc3f830: f81f83a8     	stur	x8, [x29, #-0x8]
+ cc3f834: f9400008     	ldr	x8, [x0]
+ cc3f838: f81d83a1     	stur	x1, [x29, #-0x28]
+ cc3f83c: f9401108     	ldr	x8, [x8, #0x20]
+ cc3f840: d63f0100     	blr	x8
+ cc3f844: eb16001f     	cmp	x0, x22
+ cc3f848: 54000042     	b.hs	0xcc3f850 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0xc9c014>
+    --- slot 6 (0xd60d430) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d430: d10183ff     	sub	sp, sp, #0x60
+ d60d434: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ d60d438: a9035ff8     	stp	x24, x23, [sp, #0x30]
+ d60d43c: a90457f6     	stp	x22, x21, [sp, #0x40]
+ d60d440: a9054ff4     	stp	x20, x19, [sp, #0x50]
+ d60d444: 910083fd     	add	x29, sp, #0x20
+ d60d448: d53bd058     	mrs	x24, TPIDR_EL0
+ d60d44c: aa0303f7     	mov	x23, x3
+ d60d450: aa0203f5     	mov	x21, x2
+ d60d454: f9401708     	ldr	x8, [x24, #0x28]
+ d60d458: aa0003f4     	mov	x20, x0
+ d60d45c: aa0103f3     	mov	x19, x1
+ d60d460: f81f83a8     	stur	x8, [x29, #-0x8]
+ d60d464: f9400008     	ldr	x8, [x0]
+ d60d468: f9400908     	ldr	x8, [x8, #0x10]
+ d60d46c: d63f0100     	blr	x8
+ d60d470: aa1403f6     	mov	x22, x20
+ d60d474: aa1403e0     	mov	x0, x20
+ d60d478: f84306c8     	ldr	x8, [x22], #0x30
+    --- slot 7 (0xd60d644) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d644: f9400008     	ldr	x8, [x0]
+ d60d648: aa1f03e3     	mov	x3, xzr
+ d60d64c: f9401904     	ldr	x4, [x8, #0x30]
+ d60d650: d61f0080     	br	x4
+ d60d654: d10583ff     	sub	sp, sp, #0x160
+ d60d658: a9127bfd     	stp	x29, x30, [sp, #0x120]
+ d60d65c: a9135ffc     	stp	x28, x23, [sp, #0x130]
+ d60d660: a91457f6     	stp	x22, x21, [sp, #0x140]
+ d60d664: a9154ff4     	stp	x20, x19, [sp, #0x150]
+ d60d668: 910483fd     	add	x29, sp, #0x120
+ d60d66c: d53bd055     	mrs	x21, TPIDR_EL0
+ d60d670: aa0803f3     	mov	x19, x8
+ d60d674: 910223e8     	add	x8, sp, #0x88
+ d60d678: f94016a9     	ldr	x9, [x21, #0x28]
+ d60d67c: aa0103f4     	mov	x20, x1
+ d60d680: 910223f6     	add	x22, sp, #0x88
+ d60d684: f81f83a9     	stur	x9, [x29, #-0x8]
+ d60d688: f9400009     	ldr	x9, [x0]
+ d60d68c: f9404129     	ldr	x9, [x9, #0x80]
+    --- slot 8 (0xd60dbd8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60dbd8: d10403ff     	sub	sp, sp, #0x100
+ d60dbdc: a90d7bfd     	stp	x29, x30, [sp, #0xd0]
+ d60dbe0: a90e57f6     	stp	x22, x21, [sp, #0xe0]
+ d60dbe4: a90f4ff4     	stp	x20, x19, [sp, #0xf0]
+ d60dbe8: 910343fd     	add	x29, sp, #0xd0
+ d60dbec: d53bd055     	mrs	x21, TPIDR_EL0
+ d60dbf0: 6f00e400     	movi	v0.2d, #0000000000000000
+ d60dbf4: aa0103f3     	mov	x19, x1
+ d60dbf8: f94016a8     	ldr	x8, [x21, #0x28]
+ d60dbfc: aa0003f4     	mov	x20, x0
+ d60dc00: 910043f6     	add	x22, sp, #0x10
+ d60dc04: f81f83a8     	stur	x8, [x29, #-0x8]
+ d60dc08: 52a7ec08     	mov	w8, #0x3f600000         // =1063256064
+ d60dc0c: ad0103e0     	stp	q0, q0, [sp, #0x20]
+ d60dc10: ad0203e0     	stp	q0, q0, [sp, #0x40]
+ d60dc14: ad0303e0     	stp	q0, q0, [sp, #0x60]
+ d60dc18: 3d8007e0     	str	q0, [sp, #0x10]
+ d60dc1c: b9005be8     	str	w8, [sp, #0x58]
+ d60dc20: 910062c0     	add	x0, x22, #0x18
+    --- slot 9 (0xd60d654) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d654: d10583ff     	sub	sp, sp, #0x160
+ d60d658: a9127bfd     	stp	x29, x30, [sp, #0x120]
+ d60d65c: a9135ffc     	stp	x28, x23, [sp, #0x130]
+ d60d660: a91457f6     	stp	x22, x21, [sp, #0x140]
+ d60d664: a9154ff4     	stp	x20, x19, [sp, #0x150]
+ d60d668: 910483fd     	add	x29, sp, #0x120
+ d60d66c: d53bd055     	mrs	x21, TPIDR_EL0
+ d60d670: aa0803f3     	mov	x19, x8
+ d60d674: 910223e8     	add	x8, sp, #0x88
+ d60d678: f94016a9     	ldr	x9, [x21, #0x28]
+ d60d67c: aa0103f4     	mov	x20, x1
+ d60d680: 910223f6     	add	x22, sp, #0x88
+ d60d684: f81f83a9     	stur	x9, [x29, #-0x8]
+ d60d688: f9400009     	ldr	x9, [x0]
+ d60d68c: f9404129     	ldr	x9, [x9, #0x80]
+ d60d690: d63f0120     	blr	x9
+ d60d694: d10143a0     	sub	x0, x29, #0x50
+ d60d698: 910223e1     	add	x1, sp, #0x88
+ d60d69c: 957f0d3c     	bl	0x135d0b8c <initMallocRedirect+0x1b1b0>
+========================================================================
+RTTI TARGET: 18MerchantRecipeList
+  _ZTS @ 0x340b2cb
+  _ZTI matches: ['0x13d6f9b0']
+  VTable @ 0x13d6f880 (offset_to_top=0)
+    [  0] 0x103b56a8  FD 7B BD A9 F6 57 01 A9 F4 4F 02 A9 FD 03 00 91
+    [  1] 0x103b5748  FD 7B BE A9 F3 0B 00 F9 FD 03 00 91 F3 03 00 AA
+    [  2] 0x103a7bd8  FD 7B BB A9 FA 67 01 A9 F8 5F 02 A9 F6 57 03 A9
+    [  3] 0x103a7e34  FF 43 02 D1 FD 7B 03 A9 FC 6F 04 A9 FA 67 05 A9
+    [  4] 0x103a818c  FD 7B BA A9 FB 0B 00 F9 FA 67 02 A9 F8 5F 03 A9
+    [  5] 0x103a82c4  08 00 40 F9 22 00 02 91 23 00 04 91 04 11 40 F9
+    [  6] 0x103a82d8  FD 7B BA A9 FC 6F 01 A9 FA 67 02 A9 F8 5F 03 A9
+    [  7] 0x103a8cfc  FD 7B BA A9 FC 6F 01 A9 FA 67 02 A9 F8 5F 03 A9
+    [end at slot 8: 0x0]
+    --- slot 0 (0x103b56a8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103b56a8: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+103b56ac: a90157f6     	stp	x22, x21, [sp, #0x10]
+103b56b0: a9024ff4     	stp	x20, x19, [sp, #0x20]
+103b56b4: 910003fd     	mov	x29, sp
+103b56b8: aa0003f3     	mov	x19, x0
+103b56bc: f9401000     	ldr	x0, [x0, #0x20]
+103b56c0: d001cdc8     	adrp	x8, 0x13d6f000 <_ZTINSt6__ndk110__function6__baseIFviPKvEEE+0xa38>
+103b56c4: 91220108     	add	x8, x8, #0x880
+103b56c8: f9000268     	str	x8, [x19]
+103b56cc: b4000060     	cbz	x0, 0x103b56d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4411e9c>
+103b56d0: f9001660     	str	x0, [x19, #0x28]
+103b56d4: 94c87b13     	bl	0x135d4320 <_ZdlPv@plt>
+103b56d8: f9400675     	ldr	x21, [x19, #0x8]
+103b56dc: b40002f5     	cbz	x21, 0x103b5738 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4411efc>
+103b56e0: f9400a76     	ldr	x22, [x19, #0x10]
+103b56e4: aa1503e0     	mov	x0, x21
+103b56e8: eb1502df     	cmp	x22, x21
+103b56ec: 540001c0     	b.eq	0x103b5724 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4411ee8>
+103b56f0: d10022c0     	sub	x0, x22, #0x8
+    --- slot 1 (0x103b5748) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103b5748: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+103b574c: f9000bf3     	str	x19, [sp, #0x10]
+103b5750: 910003fd     	mov	x29, sp
+103b5754: aa0003f3     	mov	x19, x0
+103b5758: 97ffffd4     	bl	0x103b56a8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4411e6c>
+103b575c: aa1303e0     	mov	x0, x19
+103b5760: f9400bf3     	ldr	x19, [sp, #0x10]
+103b5764: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+103b5768: 14c87aee     	b	0x135d4320 <_ZdlPv@plt>
+103b576c: d65f03c0     	ret
+103b5770: 14c87aec     	b	0x135d4320 <_ZdlPv@plt>
+103b5774: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+103b5778: f9000bf5     	str	x21, [sp, #0x10]
+103b577c: a9024ff4     	stp	x20, x19, [sp, #0x20]
+103b5780: 910003fd     	mov	x29, sp
+103b5784: aa0003f3     	mov	x19, x0
+103b5788: f9403400     	ldr	x0, [x0, #0x68]
+103b578c: d001cdc8     	adrp	x8, 0x13d6f000 <_ZTINSt6__ndk110__function6__baseIFviPKvEEE+0xa38>
+103b5790: 91210108     	add	x8, x8, #0x840
+    --- slot 2 (0x103a7bd8) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103a7bd8: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+103a7bdc: a90167fa     	stp	x26, x25, [sp, #0x10]
+103a7be0: a9025ff8     	stp	x24, x23, [sp, #0x20]
+103a7be4: a90357f6     	stp	x22, x21, [sp, #0x30]
+103a7be8: a9044ff4     	stp	x20, x19, [sp, #0x40]
+103a7bec: 910003fd     	mov	x29, sp
+103a7bf0: aa0203f3     	mov	x19, x2
+103a7bf4: aa0103f4     	mov	x20, x1
+103a7bf8: aa0003f6     	mov	x22, x0
+103a7bfc: 37f80883     	tbnz	w3, #0x1f, 0x103a7d0c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x44044d0>
+103a7c00: a940a6c8     	ldp	x8, x9, [x22, #0x8]
+103a7c04: 529b426b     	mov	w11, #0xda13            // =55827
+103a7c08: 72ad096b     	movk	w11, #0x684b, lsl #16
+103a7c0c: cb08012a     	sub	x10, x9, x8
+103a7c10: d344fd4a     	lsr	x10, x10, #4
+103a7c14: 1b0b7d4a     	mul	w10, w10, w11
+103a7c18: 6b03015f     	cmp	w10, w3
+103a7c1c: 540007ad     	b.le	0x103a7d10 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x44044d4>
+103a7c20: 52803609     	mov	w9, #0x1b0              // =432
+    --- slot 3 (0x103a7e34) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103a7e34: d10243ff     	sub	sp, sp, #0x90
+103a7e38: a9037bfd     	stp	x29, x30, [sp, #0x30]
+103a7e3c: a9046ffc     	stp	x28, x27, [sp, #0x40]
+103a7e40: a90567fa     	stp	x26, x25, [sp, #0x50]
+103a7e44: a9065ff8     	stp	x24, x23, [sp, #0x60]
+103a7e48: a90757f6     	stp	x22, x21, [sp, #0x70]
+103a7e4c: a9084ff4     	stp	x20, x19, [sp, #0x80]
+103a7e50: 9100c3fd     	add	x29, sp, #0x30
+103a7e54: d53bd058     	mrs	x24, TPIDR_EL0
+103a7e58: aa0003f5     	mov	x21, x0
+103a7e5c: d29b4279     	mov	x25, #0xda13            // =55827
+103a7e60: f9401708     	ldr	x8, [x24, #0x28]
+103a7e64: f2ad0979     	movk	x25, #0x684b, lsl #16
+103a7e68: aa0103f4     	mov	x20, x1
+103a7e6c: f2d425f9     	movk	x25, #0xa12f, lsl #32
+103a7e70: aa0003f3     	mov	x19, x0
+103a7e74: f81f83a8     	stur	x8, [x29, #-0x8]
+103a7e78: f2f097b9     	movk	x25, #0x84bd, lsl #48
+103a7e7c: a9c0a2a9     	ldp	x9, x8, [x21, #0x8]!
+    --- slot 4 (0x103a818c) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103a818c: a9ba7bfd     	stp	x29, x30, [sp, #-0x60]!
+103a8190: f9000bfb     	str	x27, [sp, #0x10]
+103a8194: a90267fa     	stp	x26, x25, [sp, #0x20]
+103a8198: a9035ff8     	stp	x24, x23, [sp, #0x30]
+103a819c: a90457f6     	stp	x22, x21, [sp, #0x40]
+103a81a0: a9054ff4     	stp	x20, x19, [sp, #0x50]
+103a81a4: 910003fd     	mov	x29, sp
+103a81a8: a940a408     	ldp	x8, x9, [x0, #0x8]
+103a81ac: eb08013f     	cmp	x9, x8
+103a81b0: 54000780     	b.eq	0x103a82a0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x4404a64>
+103a81b4: d29b427b     	mov	x27, #0xda13            // =55827
+103a81b8: aa0303f3     	mov	x19, x3
+103a81bc: aa0203f4     	mov	x20, x2
+103a81c0: f2ad097b     	movk	x27, #0x684b, lsl #16
+103a81c4: aa0003f5     	mov	x21, x0
+103a81c8: aa0103f6     	mov	x22, x1
+103a81cc: f2d425fb     	movk	x27, #0xa12f, lsl #32
+103a81d0: aa1f03e9     	mov	x9, xzr
+103a81d4: 52800039     	mov	w25, #0x1               // =1
+    --- slot 5 (0x103a82c4) ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+103a82c4: f9400008     	ldr	x8, [x0]
+103a82c8: 91020022     	add	x2, x1, #0x80
+103a82cc: 91040023     	add	x3, x1, #0x100
+103a82d0: f9401104     	ldr	x4, [x8, #0x20]
+103a82d4: d61f0080     	br	x4
+103a82d8: a9ba7bfd     	stp	x29, x30, [sp, #-0x60]!
+103a82dc: a9016ffc     	stp	x28, x27, [sp, #0x10]
+103a82e0: a90267fa     	stp	x26, x25, [sp, #0x20]
+103a82e4: a9035ff8     	stp	x24, x23, [sp, #0x30]
+103a82e8: a90457f6     	stp	x22, x21, [sp, #0x40]
+103a82ec: a9054ff4     	stp	x20, x19, [sp, #0x50]
+103a82f0: 910003fd     	mov	x29, sp
+103a82f4: d10983ff     	sub	sp, sp, #0x260
+103a82f8: d53bd048     	mrs	x8, TPIDR_EL0
+103a82fc: aa0003f3     	mov	x19, x0
+103a8300: aa0103f7     	mov	x23, x1
+103a8304: f90007e8     	str	x8, [sp, #0x8]
+103a8308: f9401508     	ldr	x8, [x8, #0x28]
+103a830c: f81f03a8     	stur	x8, [x29, #-0x10]
+
+========================================================================
+CLEAN STRING XREFS IN .text (ADRP + ADD)
+  0x3316c96 "NSt6__ndk114default_deleteI25EntityComponentDefinitionIN11SharedTypes8v1_26_6035EconomyTradeableComponentDefinitionE29EconomyTradeableDefinitionTagEEE" -> ['0xfbce0e0']
+    --- xref @ 0xfbce0e0 ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ fbce0bc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ fbce0c0: 14e81898     	b	0x135d4320 <_ZdlPv@plt>
+ fbce0c4: f9400c00     	ldr	x0, [x0, #0x18]
+ fbce0c8: b4000080     	cbz	x0, 0xfbce0d8 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x3c2a89c>
+ fbce0cc: f9400008     	ldr	x8, [x0]
+ fbce0d0: f9401901     	ldr	x1, [x8, #0x30]
+ fbce0d4: d61f0020     	br	x1
+ fbce0d8: d65f03c0     	ret
+ fbce0dc: f9400428     	ldr	x8, [x1, #0x8]
+ fbce0e0: 90f9ba49     	adrp	x9, 0x3316000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8optionalIjEENS_9allocatorIS2_EEEE+0x8ca4e>
+ fbce0e4: 91325929     	add	x9, x9, #0xc96
+ fbce0e8: 9100600a     	add	x10, x0, #0x18
+ fbce0ec: eb09011f     	cmp	x8, x9
+ fbce0f0: 9a9f0140     	csel	x0, x10, xzr, eq
+ fbce0f4: d65f03c0     	ret
+ fbce0f8: 14e8188a     	b	0x135d4320 <_ZdlPv@plt>
+ fbce0fc: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ fbce100: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ fbce104: 910003fd     	mov	x29, sp
+ fbce108: f9401414     	ldr	x20, [x0, #0x28]
+ fbce10c: aa0003f3     	mov	x19, x0
+  0x246bf11 "UpdateTradePacket" -> ['0xd60d410', '0xd60dcd4', '0xd60ded4', '0xd60e084', '0xd60f7ec']
+    --- xref @ 0xd60d410 ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60d3ec: f9400bf3     	ldr	x19, [sp, #0x10]
+ d60d3f0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ d60d3f4: d65f03c0     	ret
+ d60d3f8: f9400e60     	ldr	x0, [x19, #0x18]
+ d60d3fc: f9400bf3     	ldr	x19, [sp, #0x10]
+ d60d400: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ d60d404: 157f1bc7     	b	0x135d4320 <_ZdlPv@plt>
+ d60d408: 52800a00     	mov	w0, #0x50               // =80
+ d60d40c: d65f03c0     	ret
+ d60d410: d0fa72e0     	adrp	x0, 0x246b000
+ d60d414: 913c4400     	add	x0, x0, #0xf11
+ d60d418: 52800221     	mov	w1, #0x11               // =17
+ d60d41c: d65f03c0     	ret
+ d60d420: b9409000     	ldr	w0, [x0, #0x90]
+ d60d424: d65f03c0     	ret
+ d60d428: b9009001     	str	w1, [x0, #0x90]
+ d60d42c: d65f03c0     	ret
+ d60d430: d10183ff     	sub	sp, sp, #0x60
+ d60d434: a9027bfd     	stp	x29, x30, [sp, #0x20]
+ d60d438: a9035ff8     	stp	x24, x23, [sp, #0x30]
+ d60d43c: a90457f6     	stp	x22, x21, [sp, #0x40]
+    --- xref @ 0xd60dcd4 ---
+000000000bfa383c <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo>:
+ d60dcb0: b4000128     	cbz	x8, 0xd60dcd4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x166a498>
+ d60dcb4: 39406109     	ldrb	w9, [x8, #0x18]
+ d60dcb8: a942290b     	ldp	x11, x10, [x8, #0x20]
+ d60dcbc: 91006508     	add	x8, x8, #0x19
+ d60dcc0: d341fd2c     	lsr	x12, x9, #1
+ d60dcc4: 7200013f     	tst	w9, #0x1
+ d60dcc8: 9a8a0104     	csel	x4, x8, x10, eq
+ d60dccc: 9a8b0185     	csel	x5, x12, x11, eq
+ d60dcd0: 14000004     	b	0xd60dce0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x166a4a4>
+ d60dcd4: d0fa72e4     	adrp	x4, 0x246b000
+ d60dcd8: 913c4484     	add	x4, x4, #0xf11
+ d60dcdc: 52800225     	mov	w5, #0x11               // =17
+ d60dce0: 52818143     	mov	w3, #0xc0a              // =3082
+ d60dce4: d10123a0     	sub	x0, x29, #0x48
+ d60dce8: 910043e2     	add	x2, sp, #0x10
+ d60dcec: 72add663     	movk	w3, #0x6eb3, lsl #16
+ d60dcf0: 2a1f03e6     	mov	w6, wzr
+ d60dcf4: 94034f02     	bl	0xd6e18fc <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x173e0c0>
+ d60dcf8: 385f03a8     	ldurb	w8, [x29, #-0x10]
+ d60dcfc: 52800029     	mov	w9, #0x1                // =1
+ d60dd00: 381f13a9     	sturb	w9, [x29, #-0xf]
+  0x2d8d0f5 "ZN22Trade2ScreenController21_registerStateMachineEvE3$_0" -> ['0xa6902e0']
+    --- xref @ 0xa6902e0 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a6902bc: 72a23408     	movk	w8, #0x11a0, lsl #16
+ a6902c0: 7a4812c4     	ccmp	w22, w8, #0x4, ne
+ a6902c4: 1a9f17e0     	cset	w0, eq
+ a6902c8: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+ a6902cc: f9400bf7     	ldr	x23, [sp, #0x10]
+ a6902d0: a94257f6     	ldp	x22, x21, [sp, #0x20]
+ a6902d4: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+ a6902d8: d65f03c0     	ret
+ a6902dc: f9400428     	ldr	x8, [x1, #0x8]
+ a6902e0: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a6902e4: 9103d529     	add	x9, x9, #0xf5
+ a6902e8: 9100200a     	add	x10, x0, #0x8
+ a6902ec: eb09011f     	cmp	x8, x9
+ a6902f0: 9a9f0140     	csel	x0, x10, xzr, eq
+ a6902f4: d65f03c0     	ret
+ a6902f8: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a6902fc: 910d4000     	add	x0, x0, #0x350
+ a690300: d65f03c0     	ret
+ a690304: 1505cf55     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a690308: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a69030c: f9000bf3     	str	x19, [sp, #0x10]
+  0x2d8d1e3 "ZN22Trade2ScreenController21_registerStateMachineEvE3$_1" -> ['0xa6905b0']
+    --- xref @ 0xa6905b0 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a69058c: 9505ceb3     	bl	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a690590: f94016c8     	ldr	x8, [x22, #0x28]
+ a690594: f85f83a9     	ldur	x9, [x29, #-0x8]
+ a690598: eb09011f     	cmp	x8, x9
+ a69059c: 54000061     	b.ne	0xa6905a8 <_ZdlPvSt11align_val_t+0x9fbbf0>
+ a6905a0: aa1303e0     	mov	x0, x19
+ a6905a4: 97881c64     	bl	0x8897734 <_ZN10astc_codec13InfillWeightsERKNSt6__ndk16vectorIiNS0_9allocatorIiEEEENS_9FootprintEii+0x48ac>
+ a6905a8: 9505ce4f     	bl	0xe803ee4 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x28606a8>
+ a6905ac: f9400428     	ldr	x8, [x1, #0x8]
+ a6905b0: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a6905b4: 91078d29     	add	x9, x9, #0x1e3
+ a6905b8: 9100200a     	add	x10, x0, #0x8
+ a6905bc: eb09011f     	cmp	x8, x9
+ a6905c0: 9a9f0140     	csel	x0, x10, xzr, eq
+ a6905c4: d65f03c0     	ret
+ a6905c8: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a6905cc: 910f4000     	add	x0, x0, #0x3d0
+ a6905d0: d65f03c0     	ret
+ a6905d4: 1505cea1     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a6905d8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a6905dc: f9000bf3     	str	x19, [sp, #0x10]
+  0x2d8d2d1 "ZN22Trade2ScreenController21_registerStateMachineEvE3$_2" -> ['0xa690688']
+    --- xref @ 0xa690688 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a690664: 6b08027f     	cmp	w19, w8
+ a690668: 528b76c8     	mov	w8, #0x5bb6             // =23478
+ a69066c: 72a23408     	movk	w8, #0x11a0, lsl #16
+ a690670: 7a481264     	ccmp	w19, w8, #0x4, ne
+ a690674: 1a9f17e0     	cset	w0, eq
+ a690678: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ a69067c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ a690680: d65f03c0     	ret
+ a690684: f9400428     	ldr	x8, [x1, #0x8]
+ a690688: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a69068c: 910b4529     	add	x9, x9, #0x2d1
+ a690690: 9100200a     	add	x10, x0, #0x8
+ a690694: eb09011f     	cmp	x8, x9
+ a690698: 9a9f0140     	csel	x0, x10, xzr, eq
+ a69069c: d65f03c0     	ret
+ a6906a0: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a6906a4: 91114000     	add	x0, x0, #0x450
+ a6906a8: d65f03c0     	ret
+ a6906ac: 1505ce6b     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a6906b0: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a6906b4: f9000bf3     	str	x19, [sp, #0x10]
+  0x2d8d3bf "ZN22Trade2ScreenController21_registerStateMachineEvE3$_3" -> ['0xa690740']
+    --- xref @ 0xa690740 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a69071c: 6b09011f     	cmp	w8, w9
+ a690720: 528b76c9     	mov	w9, #0x5bb6             // =23478
+ a690724: 72a23409     	movk	w9, #0x11a0, lsl #16
+ a690728: 7a491104     	ccmp	w8, w9, #0x4, ne
+ a69072c: 1a9f17e0     	cset	w0, eq
+ a690730: d65f03c0     	ret
+ a690734: 2a1f03e0     	mov	w0, wzr
+ a690738: d65f03c0     	ret
+ a69073c: f9400428     	ldr	x8, [x1, #0x8]
+ a690740: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a690744: 910efd29     	add	x9, x9, #0x3bf
+ a690748: 9100200a     	add	x10, x0, #0x8
+ a69074c: eb09011f     	cmp	x8, x9
+ a690750: 9a9f0140     	csel	x0, x10, xzr, eq
+ a690754: d65f03c0     	ret
+ a690758: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a69075c: 91134000     	add	x0, x0, #0x4d0
+ a690760: d65f03c0     	ret
+ a690764: 1505ce3d     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a690768: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a69076c: f9000bf3     	str	x19, [sp, #0x10]
+  0x2d8d4ad "ZN22Trade2ScreenController21_registerStateMachineEvE3$_4" -> ['0xa6907f8']
+    --- xref @ 0xa6907f8 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a6907d4: 6b09011f     	cmp	w8, w9
+ a6907d8: 528b76c9     	mov	w9, #0x5bb6             // =23478
+ a6907dc: 72a23409     	movk	w9, #0x11a0, lsl #16
+ a6907e0: 7a491104     	ccmp	w8, w9, #0x4, ne
+ a6907e4: 1a9f17e0     	cset	w0, eq
+ a6907e8: d65f03c0     	ret
+ a6907ec: 2a1f03e0     	mov	w0, wzr
+ a6907f0: d65f03c0     	ret
+ a6907f4: f9400428     	ldr	x8, [x1, #0x8]
+ a6907f8: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a6907fc: 9112b529     	add	x9, x9, #0x4ad
+ a690800: 9100200a     	add	x10, x0, #0x8
+ a690804: eb09011f     	cmp	x8, x9
+ a690808: 9a9f0140     	csel	x0, x10, xzr, eq
+ a69080c: d65f03c0     	ret
+ a690810: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a690814: 91154000     	add	x0, x0, #0x550
+ a690818: d65f03c0     	ret
+ a69081c: 1505ce0f     	b	0xe804058 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x286081c>
+ a690820: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a690824: f9000bf3     	str	x19, [sp, #0x10]
+  0x2d8d59b "ZN22Trade2ScreenController21_registerStateMachineEvE3$_5" -> ['0xa6908b0']
+    --- xref @ 0xa6908b0 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ a69088c: 6b09011f     	cmp	w8, w9
+ a690890: 528b76c9     	mov	w9, #0x5bb6             // =23478
+ a690894: 72a23409     	movk	w9, #0x11a0, lsl #16
+ a690898: 7a491104     	ccmp	w8, w9, #0x4, ne
+ a69089c: 1a9f17e0     	cset	w0, eq
+ a6908a0: d65f03c0     	ret
+ a6908a4: 2a1f03e0     	mov	w0, wzr
+ a6908a8: d65f03c0     	ret
+ a6908ac: f9400428     	ldr	x8, [x1, #0x8]
+ a6908b0: b0fc37e9     	adrp	x9, 0x2d8d000 <_ZTSNSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0xb04a>
+ a6908b4: 91166d29     	add	x9, x9, #0x59b
+ a6908b8: 9100200a     	add	x10, x0, #0x8
+ a6908bc: eb09011f     	cmp	x8, x9
+ a6908c0: 9a9f0140     	csel	x0, x10, xzr, eq
+ a6908c4: d65f03c0     	ret
+ a6908c8: d00497a0     	adrp	x0, 0x13986000 <_ZTINSt6__ndk120__shared_ptr_emplaceINS_8functionIFviEEENS_9allocatorIS3_EEEE+0x9c88>
+ a6908cc: 91174000     	add	x0, x0, #0x5d0
+ a6908d0: d65f03c0     	ret
+ a6908d4: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ a6908d8: f9000bf3     	str	x19, [sp, #0x10]
+ a6908dc: 910003fd     	mov	x29, sp
+  0x2584599 "isClientSideGenerationEnabled" -> ['0xbf68408']
+    --- xref @ 0xbf68408 ---
+0000000009c949b8 <_ZdlPvSt11align_val_t>:
+ bf683e4: 52800024     	mov	w4, #0x1                // =1
+ bf683e8: 9774f2a4     	bl	0x9ca4e78 <_ZdlPvSt11align_val_t+0x104c0>
+ bf683ec: 90fb41a1     	adrp	x1, 0x279c000
+ bf683f0: 9105f421     	add	x1, x1, #0x17d
+ bf683f4: 910163e0     	add	x0, sp, #0x58
+ bf683f8: 91014282     	add	x2, x20, #0x50
+ bf683fc: 52800163     	mov	w3, #0xb                // =11
+ bf68400: 52800024     	mov	w4, #0x1                // =1
+ bf68404: 9725ea6d     	bl	0x88e2db8 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus+0x2d000>
+ bf68408: 90fb30e1     	adrp	x1, 0x2584000
+ bf6840c: 91166421     	add	x1, x1, #0x599
+ bf68410: 910163e0     	add	x0, sp, #0x58
+ bf68414: 91016682     	add	x2, x20, #0x59
+ bf68418: 52800163     	mov	w3, #0xb                // =11
+ bf6841c: 52800024     	mov	w4, #0x1                // =1
+ bf68420: 9725e940     	bl	0x88e2920 <Java_com_mojang_minecraftpe_NetworkMonitor_nativeUpdateNetworkStatus+0x2cb68>
+ bf68424: 910163e1     	add	x1, sp, #0x58
+ bf68428: aa1303e0     	mov	x0, x19
+ bf6842c: 9400f497     	bl	0xbfa5688 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0x1e4c>
+ bf68430: 910163e0     	add	x0, sp, #0x58
+ bf68434: 94011ea7     	bl	0xbfafed0 <Java_com_mojang_minecraftpe_AppExitInfoHelper_nativeSendApplicationExitInfo+0xc694>
