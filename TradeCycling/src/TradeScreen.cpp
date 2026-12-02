@@ -1,6 +1,7 @@
 #include "TradeScreen.hpp"
 
 #include <fstream>
+#include <span>
 #include <pl/Input.hpp>
 #include <pl/Logger.hpp>
 #include <pl/ModMenu.hpp>

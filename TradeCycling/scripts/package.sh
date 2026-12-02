@@ -14,21 +14,23 @@ resolve_ndk() {
     echo "${ANDROID_NDK_HOME}"
     return 0
   fi
-  if [[ -n "${ANDROID_HOME:-}" ]]; then
-    if [[ -d "${ANDROID_HOME}/ndk/28.2.13676358" ]]; then
-      echo "${ANDROID_HOME}/ndk/28.2.13676358"
-      return 0
-    fi
-    if [[ -d "${ANDROID_HOME}/ndk" ]]; then
-      local latest
-      latest="$(ls -1d "${ANDROID_HOME}/ndk"/* 2>/dev/null | sort -V | tail -n 1 || true)"
-      if [[ -n "${latest}" && -d "${latest}" ]]; then
-        echo "${latest}"
+  for sdk_root in "${ANDROID_HOME:-}" "${ANDROID_SDK_ROOT:-}" "${HOME}/.android/sdk" "/usr/local/lib/android/sdk"; do
+    if [[ -n "${sdk_root}" && -d "${sdk_root}" ]]; then
+      if [[ -d "${sdk_root}/ndk/28.2.13676358" ]]; then
+        echo "${sdk_root}/ndk/28.2.13676358"
         return 0
       fi
+      if [[ -d "${sdk_root}/ndk" ]]; then
+        local latest
+        latest="$(ls -1d "${sdk_root}/ndk"/* 2>/dev/null | sort -V | tail -n 1 || true)"
+        if [[ -n "${latest}" && -d "${latest}" ]]; then
+          echo "${latest}"
+          return 0
+        fi
+      fi
     fi
-  fi
-  echo "Android NDK not found. Set ANDROID_NDK_HOME or ANDROID_HOME." >&2
+  done
+  echo "Android NDK not found. Set ANDROID_NDK_HOME, ANDROID_HOME, or ANDROID_SDK_ROOT." >&2
   exit 1
 }
 
